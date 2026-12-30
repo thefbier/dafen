@@ -1,7 +1,8 @@
 {
   "site": "https://dafen.cn",
-  "version": "v2-2026-12-29",
-  "checked": "2026-12-29",
+  "version": "v3-2026-12-30",
+  "checked": "2026-12-30",
+  "next_review": "2027-01-30",
   "pages": 8,
   "languages": [
     "zh-CN",
@@ -10,5 +11,6 @@
   "canonical": "self",
   "hreflang": "zh-CN/en/x-default",
   "structured_data": "WebPage+Organization",
+  "above_the_fold": "inquiry_form",
   "funding": "Cloudflare Pages free + GitHub free"
 }

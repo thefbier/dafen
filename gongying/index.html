@@ -35,9 +35,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(248,244,236,.96);backdro
 .lang-switch a{text-decoration:none;font-size:13px;font-weight:600;color:var(--muted);padding:4px 12px;border-radius:999px;line-height:1.3}
 .lang-switch a.on{background:var(--accent);color:#fff}
 .nav-strip{border-top:1px solid var(--line)}
-.nav-links{display:flex;align-items:center;gap:26px;height:44px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:2px 0;border-bottom:2px solid transparent}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;min-height:44px;padding:6px 0}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:3px 0;border-bottom:2px solid transparent}
 .nav-links a:hover,.nav-links a.on{color:var(--accent);border-bottom-color:var(--accent)}
 
 /* Above-the-fold: brief form first on mobile, alongside headline on desktop */
@@ -135,6 +134,8 @@ footer a{color:var(--muted)}
   .bar{height:54px}
   .brand{font-size:17px}
   .wrap{padding:0 16px}
+  .nav-links{gap:4px 20px;padding:8px 0;min-height:0}
+  .nav-links a{font-size:14px}
   h1{font-size:27px}
   .kicker{margin-bottom:8px}
   .hero-sub{font-size:14px;margin-bottom:6px}
@@ -157,7 +158,7 @@ footer a{color:var(--muted)}
 <body>
 <header>
   <div class="wrap bar"><a class="brand" href="/"><i></i>大芬画事</a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/gongying/" class="on">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/guanyu/">资料来源</a></nav></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/gongying/" class="on">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/guanyu/">资料出处</a></nav></div></div>
 </header>
 
 <section class="hero"><div class="wrap"><div class="hero-grid">
@@ -229,12 +230,12 @@ footer a{color:var(--muted)}
 <tr><td>肖像 / 个性定制</td><td>40×50 / 60×80cm，单幅或礼盒</td><td>照片清晰度、构图确认、修改轮次、签名</td></tr>
 </table>
 <div class="note">尺寸与数量为常见采购区间，不是统一报价标准；实际交期与单价随画面复杂度、笔触等级与排产档期变化，以当日确认为准。</div>
-<div class="src">核查日期：2026-12-30。来源：<a href="https://epaper.nfnews.com/nfdaily/html/202611/27/content_10187435.html">南方日报 2026-11-27</a>｜<a href="https://culture.people.com.cn/BIG5/n/2015/0612/c172318-27143403.html">人民网/中国经济网（TSA 时间戳）</a>。</div>
+<div class="src">数据核查日期：2026-12-30。出处：南方日报 2026-11-27；人民网 / 中国经济网（TSA 时间戳）。</div>
 </section>
 </div></main>
 <footer><div class="wrap">
 <p>公开资料整理页，与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告为准。</p>
-<p>核查日期：2026-12-30 · 下次复核：2027-01-30 · dafen.cn · <a href="/guanyu/">资料来源与更新日志</a></p>
+<p>信息更新：2026-12-30 · dafen.cn · <a href="/guanyu/">资料出处</a></p>
 </div></footer>
 
 <script>

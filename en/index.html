@@ -35,9 +35,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(248,244,236,.96);backdro
 .lang-switch a{text-decoration:none;font-size:13px;font-weight:600;color:var(--muted);padding:4px 12px;border-radius:999px;line-height:1.3}
 .lang-switch a.on{background:var(--accent);color:#fff}
 .nav-strip{border-top:1px solid var(--line)}
-.nav-links{display:flex;align-items:center;gap:26px;height:44px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:2px 0;border-bottom:2px solid transparent}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;min-height:44px;padding:6px 0}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:3px 0;border-bottom:2px solid transparent}
 .nav-links a:hover,.nav-links a.on{color:var(--accent);border-bottom-color:var(--accent)}
 
 /* Above-the-fold: brief form first on mobile, alongside headline on desktop */
@@ -135,6 +134,8 @@ footer a{color:var(--muted)}
   .bar{height:54px}
   .brand{font-size:17px}
   .wrap{padding:0 16px}
+  .nav-links{gap:4px 20px;padding:8px 0;min-height:0}
+  .nav-links a{font-size:14px}
   h1{font-size:27px}
   .kicker{margin-bottom:8px}
   .hero-sub{font-size:14px;margin-bottom:6px}
@@ -210,17 +211,17 @@ footer a{color:var(--muted)}
 <section class="section">
 <div class="sec-head"><span class="num">03</span><h2>Dafen in numbers</h2></div>
 <div class="metrics">
-<div class="metric"><b>1,200+</b><span>Galleries &amp; art institutions in the core area · Dafen Biennale</span></div>
-<div class="metric"><b>~8,000</b><span>Painters and workers in the village · Dafen Biennale</span></div>
 <div class="metric"><b>RMB 3.5bn</b><span>2025 annual output · Nanfang Daily, 2026-11-27</span></div>
 <div class="metric"><b>Aug 2026</b><span>First departure tax refund shop opened · Nanfang Daily</span></div>
+<div class="metric"><b>10 stores</b><span>Core merchants with foreign-card POS · Nanfang Daily</span></div>
+<div class="metric"><b>5,867</b><span>Settled foreign-card transactions, over RMB 1.85m</span></div>
 </div>
-<div class="src">Checked: 2026-12-30. Output and export share figures come from different years; refer to current official disclosures. Sources: <a href="https://dfbiennale.artron.net/index.php/column/menu/147">Dafen International Oil Painting Biennale</a> | <a href="https://epaper.nfnews.com/nfdaily/html/202611/27/content_10187435.html">Nanfang Daily, 2026-11-27</a>. Full source list on the <a href="/guanyu/">Chinese sources page</a>.</div>
+<div class="src">Figures checked: 2026-12-30. Statistics cover different reporting periods; refer to current official disclosures. Source: Nanfang Daily, 2026-11-27.</div>
 </section>
 </div></main>
 <footer><div class="wrap">
 <p>Public reference compilation; not affiliated with Dafen village authorities, museums or galleries. Opening hours, tax rules and prices follow current official notices.</p>
-<p>Checked: 2026-12-30 · Next review: 2027-01-30 · dafen.cn</p>
+<p>Information updated: 2026-12-30 · dafen.cn</p>
 </div></footer>
 
 <script>

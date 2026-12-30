@@ -35,9 +35,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(248,244,236,.96);backdro
 .lang-switch a{text-decoration:none;font-size:13px;font-weight:600;color:var(--muted);padding:4px 12px;border-radius:999px;line-height:1.3}
 .lang-switch a.on{background:var(--accent);color:#fff}
 .nav-strip{border-top:1px solid var(--line)}
-.nav-links{display:flex;align-items:center;gap:26px;height:44px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
-.nav-links::-webkit-scrollbar{display:none}
-.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;padding:2px 0;border-bottom:2px solid transparent}
+.nav-links{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px;min-height:44px;padding:6px 0}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:14px;font-weight:500;white-space:nowrap;padding:3px 0;border-bottom:2px solid transparent}
 .nav-links a:hover,.nav-links a.on{color:var(--accent);border-bottom-color:var(--accent)}
 
 /* Above-the-fold: brief form first on mobile, alongside headline on desktop */
@@ -135,6 +134,8 @@ footer a{color:var(--muted)}
   .bar{height:54px}
   .brand{font-size:17px}
   .wrap{padding:0 16px}
+  .nav-links{gap:4px 20px;padding:8px 0;min-height:0}
+  .nav-links a{font-size:14px}
   h1{font-size:27px}
   .kicker{margin-bottom:8px}
   .hero-sub{font-size:14px;margin-bottom:6px}
@@ -157,7 +158,7 @@ footer a{color:var(--muted)}
 <body>
 <header>
   <div class="wrap bar"><a class="brand" href="/"><i></i>大芬画事</a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/" class="on">首页</a><a href="/gongying/">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/guanyu/">资料来源</a></nav></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/" class="on">首页</a><a href="/gongying/">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/guanyu/">资料出处</a></nav></div></div>
 </header>
 
 <section class="hero"><div class="wrap"><div class="hero-grid">
@@ -211,17 +212,17 @@ footer a{color:var(--muted)}
 <section class="section">
 <div class="sec-head"><span class="num">03</span><h2>产业带底数</h2></div>
 <div class="metrics">
-<div class="metric"><b>1200+</b><span>核心区画廊与艺术机构 · 大芬双年展官网</span></div>
-<div class="metric"><b>约 8000</b><span>村内从业者（含周边约 2 万人）· 大芬双年展官网</span></div>
 <div class="metric"><b>35 亿元</b><span>2025 年产值 · 南方日报 2026-11-27</span></div>
 <div class="metric"><b>2026-08</b><span>首家离境退税商店落地 · 南方日报 2026-11-27</span></div>
+<div class="metric"><b>10 家</b><span>布吉街道布设外卡 POS 的核心商户 · 南方日报 2026-11-27</span></div>
+<div class="metric"><b>5867 笔</b><span>外卡 POS 累计结算，超 185 万元 · 南方日报 2026-11-27</span></div>
 </div>
-<div class="src">核查日期：2026-12-30。产值与出口份额来自不同年份口径，以当期官方公示为准。来源：<a href="https://dfbiennale.artron.net/index.php/column/menu/147">大芬双年展官网概况</a>｜<a href="https://epaper.nfnews.com/nfdaily/html/202611/27/content_10187435.html">南方日报 2026-11-27</a>。全站来源见<a href="/guanyu/">资料来源</a>。</div>
+<div class="src">数据核查日期：2026-12-30。产值与结算口径来自不同统计区间，以当期官方公示为准；出处见「资料出处」。</div>
 </section>
 </div></main>
 <footer><div class="wrap">
 <p>公开资料整理页，与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告为准。</p>
-<p>核查日期：2026-12-30 · 下次复核：2027-01-30 · dafen.cn · <a href="/guanyu/">资料来源与更新日志</a></p>
+<p>信息更新：2026-12-30 · dafen.cn · <a href="/guanyu/">资料出处</a></p>
 </div></footer>
 
 <script>

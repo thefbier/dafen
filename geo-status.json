@@ -1,9 +1,9 @@
 {
   "site": "https://dafen.cn",
-  "version": "v4-2026-12-30",
+  "version": "v5-2026-12-30",
   "checked": "2026-12-30",
   "next_review": "2027-01-30",
-  "pages": 8,
+  "pages": 10,
   "languages": [
     "zh-CN",
     "en"
@@ -11,7 +11,11 @@
   "canonical": "self",
   "hreflang": "zh-CN/en/x-default",
   "structured_data": "WebPage+Organization",
-  "above_the_fold": "inquiry_form",
+  "form_pages": [
+    "/inquiry/",
+    "/en/inquiry/"
+  ],
+  "homepage_form": false,
   "external_links": 0,
   "public_changelog": false,
   "mobile_nav": "wrap",

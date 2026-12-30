@@ -13,7 +13,7 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ ok: false, error: 'invalid_fields' }, { status: 400 });
   const title = '[dafen.cn 询价] ' + type;
   const md = `**类型**：${type}\n\n**规格**：${spec}\n\n**交期/目的地**：${delivery || '未填'}\n\n**联系邮箱**：${email}\n`;
-  const form = new URLSearchParams({ title, des: md });
+  const form = new URLSearchParams({ title, desp: md });
   try {
     const r = await fetch('https://sctapi.ftqq.com/' + encodeURIComponent(key) + '.send', {
       method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: form.toString()

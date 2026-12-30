@@ -1,7 +1,11 @@
 // Cloudflare Pages Function: 同域 /api/inquiry 询价通知
-// 通道优先级：Cloudflare Send Email 绑定 NOTIFY_EMAIL（免费、无日限，发往已验证目标邮箱）
+// 通道优先级：Cloudflare Email Sending REST API（免费、无日限，发往账户内已验证目标地址）
 //             → Server酱 SERVERCHAN_SENDKEY（免费版仅 5 条/天，仅作兜底）
-// 两个凭据都只在 Cloudflare Pages 控制台配置，绝不入库。
+// CF_EMAIL_TOKEN 是仅含「电子邮件发送、帐户、编辑」权限的 Cloudflare API Token，
+// 只存 Cloudflare Pages 加密 Secret，绝不入库。
+
+const CF_ACCOUNT_ID = '3989810367253b6d5373b6e80c21f0d8';
+const NOTIFY_TO = 'oilpaintings@qq.com';
 
 function text(v, n) {
   return String(v || '').trim().slice(0, n);
@@ -22,7 +26,7 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ ok: false, error: 'invalid_fields' }, { status: 400 });
   }
 
-  const title = '[大芬油画网询价] ' + type;
+  const subject = '[大芬油画网询价] ' + type;
   const lines = [
     '项目类型：' + type,
     '尺寸、数量与工艺：' + spec,
@@ -31,15 +35,31 @@ export async function onRequestPost({ request, env }) {
     '来源页：' + text(request.headers.get('referer'), 200),
   ];
 
-  // 1) 首选：Cloudflare 原生发信（Workers Free 发往已验证目标地址免费且无日限）
-  if (env.NOTIFY_EMAIL && typeof env.NOTIFY_EMAIL.send === 'function') {
+  // 1) 首选：Cloudflare Email Sending（Workers Free 向已验证目标地址发信免费、无日限）
+  const token = text(env.CF_EMAIL_TOKEN, 300);
+  if (token) {
     try {
-      const from = text(env.MAIL_FROM, 160) || 'noreply@dafen.cn';
-      const raw = 'From: ' + from + '\nSubject: ' + title + '\n\n' + lines.join('\n') + '\n';
-      await env.NOTIFY_EMAIL.send(new EmailMessage(raw));
-      return Response.json({ ok: true, channel: 'email' });
+      const from = text(env.MAIL_FROM, 160) || '大芬油画网 <noreply@cob-led-odm.com>';
+      const r = await fetch(
+        'https://api.cloudflare.com/client/v4/accounts/' + CF_ACCOUNT_ID + '/email/sending/send',
+        {
+          method: 'POST',
+          headers: {
+            Authorization: 'Bearer ' + token,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            from,
+            to: NOTIFY_TO,
+            reply_to: email,
+            subject,
+            text: lines.join('\n\n'),
+          }),
+        }
+      );
+      if (r.ok) return Response.json({ ok: true, channel: 'email' });
     } catch {
-      // 发信域未接入或目标地址未验证时，落到 Server酱兜底
+      // 令牌失效或发信域未就绪时落到 Server酱兜底
     }
   }
 
@@ -49,10 +69,7 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ ok: false, error: 'notify_not_configured' }, { status: 500 });
   }
   try {
-    const form = new URLSearchParams({
-      title,
-      desp: lines.slice(0, 4).join('\n\n'),
-    });
+    const form = new URLSearchParams({ title: subject, desp: lines.slice(0, 4).join('\n\n') });
     const r = await fetch('https://sctapi.ftqq.com/' + encodeURIComponent(key) + '.send', {
       method: 'POST',
       headers: { 'Content-Type': 'application/x-www-form-urlencoded' },

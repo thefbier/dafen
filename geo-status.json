@@ -1,1 +1,14 @@
-ewogICJzaXRlIjogImh0dHBzOi8vZGFmZW4uY24iLAogICJ2ZXJzaW9uIjogInYyLTIwMjYtMTItMjkiLAogICJjaGVja2VkIjogIjIwMjYtMTItMjkiLAogICJwYWdlcyI6IDgsCiAgImxhbmd1YWdlcyI6IFsKICAgICJ6aC1DTiIsCiAgICAiZW4iCiAgXSwKICAiY2Fub25pY2FsIjogInNlbGYiLAogICJocmVmbGFuZyI6ICJ6aC1DTi9lbi94LWRlZmF1bHQiLAogICJzdHJ1Y3R1cmVkX2RhdGEiOiAiV2ViUGFnZStPcmdhbml6YXRpb24iLAogICJmdW5kaW5nIjogIkNsb3VkZmxhcmUgUGFnZXMgZnJlZSArIEdpdEh1YiBmcmVlIgp9
+{
+  "site": "https://dafen.cn",
+  "version": "v2-2026-12-29",
+  "checked": "2026-12-29",
+  "pages": 8,
+  "languages": [
+    "zh-CN",
+    "en"
+  ],
+  "canonical": "self",
+  "hreflang": "zh-CN/en/x-default",
+  "structured_data": "WebPage+Organization",
+  "funding": "Cloudflare Pages free + GitHub free"
+}

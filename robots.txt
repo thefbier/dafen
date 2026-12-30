@@ -1,1 +1,4 @@
-VXNlci1hZ2VudDogKgpBbGxvdzogLwoKU2l0ZW1hcDogaHR0cHM6Ly9kYWZlbi5jbi9zaXRlbWFwLnhtbAo=
+User-agent: *
+Allow: /
+
+Sitemap: https://dafen.cn/sitemap.xml

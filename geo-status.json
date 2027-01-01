@@ -10,7 +10,7 @@
   ],
   "canonical": "self",
   "hreflang": "zh-CN/en/x-default",
-  "structured_data": "WebPage+Organization",
+  "structured_data": "WebPage+Organization+FAQPage+Product+Museum",
   "form_pages": [
     "/inquiry/",
     "/en/inquiry/"
@@ -19,7 +19,16 @@
   "external_links": 0,
   "public_changelog": false,
   "mobile_nav": "wrap",
+  "catalog_items": 50,
+  "catalog_pages": 3,
   "feed_items": 8,
+  "feed_years": [
+    "2026",
+    "2025",
+    "2018",
+    "2013",
+    "2003"
+  ],
   "feed_updated": "2027-01-01",
   "update_cadence": "as published",
   "funding": "Cloudflare Pages free + GitHub free"

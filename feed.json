@@ -2,28 +2,6 @@
   "updated": "2027-01-01",
   "items": [
     {
-      "id": "2026-11-10-biennale",
-      "slug": "2026-11-10-biennale",
-      "date": "2026-11-10",
-      "tag_zh": "展览与交流",
-      "tag_en": "Exhibitions",
-      "title_zh": "第五届深圳大芬国际油画双年展开幕，展期至 2027-02-28",
-      "summary_zh": "以「多元与共融」为主题，汇聚来自 52 个国家和地区的 147 件油画作品；85 个国家和地区 4881 位艺术家投稿。主展设于大芬美术馆二楼，一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间延伸至油画村艺术家工作室与画廊。",
-      "body_zh": [
-        "第五届深圳大芬国际油画双年展以「多元与共融」为主题，于 2026 年 11 月 10 日开幕，展期至 2027 年 2 月 28 日。本届从 85 个国家和地区 4881 位艺术家的投稿中选出 147 件油画作品，来自 52 个国家和地区。",
-        "主展设于大芬美术馆二楼；一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间活动延伸至油画村艺术家工作室与画廊。看样行程可据此把美术馆与村内画廊连在一起安排。"
-      ],
-      "title_en": "5th Shenzhen Dafen International Oil Painting Biennale opens through 28 Feb 2027",
-      "summary_en": "Themed \"Diversity and Integration\", the biennale shows 147 works from 52 countries and regions, selected from 4,881 submissions by artists from 85 countries and regions. The main exhibition is at Dafen Art Museum, with a collectors' show, salon and evening gallery walk across the village.",
-      "body_en": [
-        "The 5th Shenzhen Dafen International Oil Painting Biennale opened on 10 November 2026 and runs through 28 February 2027 under the theme \"Diversity and Integration\". It presents 147 oil paintings from 52 countries and regions, chosen from 4,881 submissions by artists from 85 countries and regions.",
-        "The main exhibition occupies the second floor of Dafen Art Museum, with a collectors' show on the first floor, an art salon on the third, and evening visits extending to studios and galleries across the village — useful when planning an on-site viewing itinerary."
-      ],
-      "source": "龙岗政府在线《第五届深圳大芬国际油画双年展开幕》",
-      "source_date": "2026-11-10",
-      "verified": "2027-01-01"
-    },
-    {
       "id": "2026-11-27-tax-cards",
       "slug": "2026-11-27-tax-cards",
       "date": "2026-11-27",
@@ -44,6 +22,28 @@
       "source": "南方日报 2026-11-27《一方画布牵世界 数字赋能助出海》",
       "source_date": "2026-11-27",
       "verified": "2026-12-30"
+    },
+    {
+      "id": "2026-11-10-biennale",
+      "slug": "2026-11-10-biennale",
+      "date": "2026-11-10",
+      "tag_zh": "展览与交流",
+      "tag_en": "Exhibitions",
+      "title_zh": "第五届深圳大芬国际油画双年展开幕，展期至 2027-02-28",
+      "summary_zh": "以「多元与共融」为主题，汇聚来自 52 个国家和地区的 147 件油画作品；85 个国家和地区 4881 位艺术家投稿。主展设于大芬美术馆二楼，一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间延伸至油画村艺术家工作室与画廊。",
+      "body_zh": [
+        "第五届深圳大芬国际油画双年展以「多元与共融」为主题，于 2026 年 11 月 10 日开幕，展期至 2027 年 2 月 28 日。本届从 85 个国家和地区 4881 位艺术家的投稿中选出 147 件油画作品，来自 52 个国家和地区。",
+        "主展设于大芬美术馆二楼；一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间活动延伸至油画村艺术家工作室与画廊。看样行程可据此把美术馆与村内画廊连在一起安排。"
+      ],
+      "title_en": "5th Shenzhen Dafen International Oil Painting Biennale opens through 28 Feb 2027",
+      "summary_en": "Themed \"Diversity and Integration\", the biennale shows 147 works from 52 countries and regions, selected from 4,881 submissions by artists from 85 countries and regions. The main exhibition is at Dafen Art Museum, with a collectors' show, salon and evening gallery walk across the village.",
+      "body_en": [
+        "The 5th Shenzhen Dafen International Oil Painting Biennale opened on 10 November 2026 and runs through 28 February 2027 under the theme \"Diversity and Integration\". It presents 147 oil paintings from 52 countries and regions, chosen from 4,881 submissions by artists from 85 countries and regions.",
+        "The main exhibition occupies the second floor of Dafen Art Museum, with a collectors' show on the first floor, an art salon on the third, and evening visits extending to studios and galleries across the village — useful when planning an on-site viewing itinerary."
+      ],
+      "source": "龙岗政府在线《第五届深圳大芬国际油画双年展开幕》",
+      "source_date": "2026-11-10",
+      "verified": "2027-01-01"
     },
     {
       "id": "2026-11-apec-training",
@@ -156,6 +156,75 @@
       "source_date": "2013 年"
     },
     {
+      "id": "2008-export-shift",
+      "slug": "2008-export-shift",
+      "date": "2008",
+      "date_label": "2008 年",
+      "year": "2008",
+      "tag_zh": "出口与转型",
+      "tag_en": "Export & Transition",
+      "title_zh": "2008 年海外订单骤减，大芬油画从货柜出口转向内销与原创",
+      "summary_zh": "2006—2008 年大芬年产约 500 万幅，八成以上出口，年出口额约 12 亿元人民币；2008 年秋季广交会订单锐减，物流货柜量从每年约 50 条降至 10—20 条，产业开始转向国内市场与原创作品。",
+      "body_zh": [
+        "2006 至 2008 年，大芬油画年产量约 500 万幅，其中 80%—90% 用于出口，年出口额约 12 亿元人民币；村内物流商 2004 至 2007 年每年发出约 50 条货柜。",
+        "2008 年秋季广交会后海外订单大幅下滑，货柜量降至 10—20 条，画廊与车间停工、物流公司撤出。此后大芬逐步提高内销与原创比重，买家结构从海外批发商扩展到国内酒店、商业空间与私人藏家。"
+      ],
+      "title_en": "2008 downturn shifts Dafen from container export to domestic and original work",
+      "summary_en": "From 2006 to 2008 Dafen produced around five million paintings a year, 80–90% exported, worth about RMB 1.2 billion annually. After the 2008 downturn, container volumes fell sharply and the village began shifting toward domestic buyers and original work.",
+      "body_en": [
+        "Between 2006 and 2008 Dafen turned out roughly five million paintings a year with 80–90% exported, worth around RMB 1.2 billion annually. One local freight forwarder shipped about 50 containers a year from 2004 to 2007.",
+        "After the autumn 2008 trade fair overseas orders collapsed, container volume dropped to 10–20 a year, galleries and workshops closed, and freight providers left. The village subsequently expanded domestic hotel, commercial and private sales alongside original work."
+      ],
+      "source": "参考消息网《西媒关注中国大芬油画村转型》· 南都周刊《把艺术家送上流水线》 2009",
+      "source_date": "2009 年"
+    },
+    {
+      "id": "2007-museum-opens",
+      "slug": "2007-museum-opens",
+      "date": "2007-10",
+      "date_label": "2007 年 10 月",
+      "year": "2007",
+      "tag_zh": "场馆与产业",
+      "tag_en": "Venues & Industry",
+      "title_zh": "大芬美术馆建成开放，油画年产值升至 4.3 亿元",
+      "summary_zh": "政府投资近 1 亿元建成的大芬美术馆于 2007 年 10 月开业，成为全国第一家美术产业园区配套美术馆；同期大芬油画产业产值从 2005 年的 2.79 亿元升至 2007 年的 4.3 亿元。",
+      "body_zh": [
+        "2007 年 10 月，投资近 1 亿元的大芬美术馆建成开放，被视为大芬从出口加工集群向文化艺术园区转型的标志。",
+        "产值方面，公开口径为 2005 年 2.79 亿元、2007 年 4.3 亿元；2007 年也是大芬油画出口与生产规模的高点之一。"
+      ],
+      "title_en": "Dafen Art Museum opens in October 2007 as output reaches RMB 430 million",
+      "summary_en": "Dafen Art Museum, built with nearly RMB 100 million of public investment, opened in October 2007 as China's first museum attached to an art industrial park. Reported output rose from RMB 279 million in 2005 to RMB 430 million in 2007.",
+      "body_en": [
+        "Dafen Art Museum opened in October 2007 after nearly RMB 100 million of public investment, marking the village's move from an export-production cluster toward a cultural district.",
+        "Reported annual output rose from RMB 279 million in 2005 to RMB 430 million in 2007, near the peak of Dafen's export volume."
+      ],
+      "source": "第一财经商业数据中心《解密深圳「油画工厂」》· 南方日报相关报道",
+      "source_date": "2020 年 / 2026 年"
+    },
+    {
+      "id": "2004-studio-fair",
+      "slug": "2004-studio-fair",
+      "date": "2004",
+      "date_label": "2004 年",
+      "year": "2004",
+      "tag_zh": "站点与工作室",
+      "tag_en": "Site & Studio",
+      "title_zh": "大芬建起油画工作室，并成为首届文博会唯一分会场",
+      "summary_zh": "2004 年在大芬建立油画工作室，承接酒店配画与出口订单；同年大芬成为首届深圳文博会唯一分会场，举办千人现场创作。当年 11 月《深圳特区报》报道，村内已有 300 多家画廊、700 多间油画个人工作室与作坊，1—10 月销售额 1.1 亿元。",
+      "body_zh": [
+        "2004 年，油画工作室在大芬成立，按房型、尺寸与笔触等级分批排产，同时服务国内酒店配画与海外订单。",
+        "同年大芬成为首届中国（深圳）国际文化产业博览交易会唯一分会场，约 1100 名画家沿主干道现场作画，获「国家文化（美术）产业示范基地」与「中国油画第一村」题词。据 2004 年 11 月《深圳特区报》统计，村内 300 多家画廊、700 多间个人工作室与作坊，8000 多名画工、画家与画商，当年 1—10 月销售额 1.1 亿元。"
+      ],
+      "title_en": "Studio established in Dafen as the village hosts the first Cultural Industries Fair",
+      "summary_en": "An oil painting studio opened in Dafen in 2004 to fill hotel and export orders. The village became the sole sub-venue of the first Shenzhen Cultural Industries Fair. A November 2004 report counted over 300 galleries, 700 studios and workshops and RMB 110 million in sales for January–October.",
+      "body_en": [
+        "An oil painting studio was established in Dafen in 2004, producing in batches by room type, size and brushwork grade for domestic hotels and overseas orders.",
+        "Dafen became the only sub-venue of the first China (Shenzhen) International Cultural Industries Fair, with around 1,100 painters working along the main street. According to Shenzhen Special Zone Daily in November 2004, the village had over 300 galleries, 700 studios and workshops and more than 8,000 painters, artisans and dealers, with RMB 110 million in sales from January to October."
+      ],
+      "source": "深圳特区报《大芬村的油画之路》 2004-11-17 · 站内沿革",
+      "source_date": "2004-11-17"
+    },
+    {
       "id": "2003-domain-launch",
       "slug": "2003-domain-launch",
       "date": "2003-09-27",
@@ -164,10 +233,10 @@
       "standalone": false,
       "tag_zh": "站点沿革",
       "tag_en": "Site History",
-      "title_zh": "dafen.cn 注册，「大芬油画网」同年上线",
-      "summary_zh": "2003 年 9 月 27 日注册 dafen.cn，同年「大芬油画网」上线；其后沿用「大芬油画网」「大芬油画交易网」，现恢复建站原名，域名与站点连续在线逾二十年。",
+      "title_zh": "dafen.cn 注册，「大芬油画网」上线",
+      "summary_zh": "2003 年 9 月 27 日注册 dafen.cn，同年「大芬油画网」上线；其后沿用「大芬油画交易网」，画室可在站内生成自己的画廊页面，挂作品、联系方式与简介，现恢复建站原名。",
       "title_en": "dafen.cn registered; Dafen Oil Painting goes online",
-      "summary_en": "dafen.cn was registered on 27 September 2003 and Dafen Oil Painting launched the same year, later also using the name Dafen Oil Painting Trading before returning to its original title. Domain and site have stayed online for over twenty years.",
+      "summary_en": "dafen.cn was registered on 27 September 2003 and Dafen Oil Painting launched the same year. Later as Dafen Oil Painting Trading, studios could generate their own gallery pages with works, contact details and profiles before the site returned to its original name.",
       "source": "CNNIC WHOIS · 站内沿革",
       "source_date": "2003-09-27"
     }

@@ -19,8 +19,10 @@
   }
   function processLabel(p) {
     var map = en
-      ? { hand: 'Hand-painted', print_hand: 'Print + hand', original: 'Original' }
-      : { hand: '纯手绘', print_hand: '印+画', original: '原创' };
+      ? { print: 'Pure print / giclée', print_hand: 'Print + hand', hand: 'Hand-painted',
+          original: 'Original', relief_3d: '3D textured print', enamel: 'Cloisonné enamel' }
+      : { print: '纯打印 / 微喷', print_hand: '印+画', hand: '纯手绘',
+          original: '原创', relief_3d: '3D 立体打印', enamel: '掐丝珐琅彩' };
     return map[p] || '';
   }
   function titleOf(x) {

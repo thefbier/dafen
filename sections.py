@@ -33,8 +33,9 @@ DETAIL_SIZES = [
     ('60×90', '24×36'), ('80×120', '32×48'), ('90×120', '36×48'),
 ]
 
-PROCESS_KEYS = [('hand', '纯手绘', 'Hand-painted'),
+PROCESS_KEYS = [('print', '纯打印 / 微喷', 'Pure print / giclée'),
                 ('print_hand', '印+画', 'Print + hand'),
+                ('hand', '纯手绘', 'Hand-painted'),
                 ('original', '原创定制', 'Original commission')]
 
 
@@ -202,8 +203,9 @@ def catalog_section(lang, page=1, per_page=20):
     cards = []
     for it in chunk:
         title = it['zh'] if zh else it['en']
-        process = ({'hand': '纯手绘', 'print_hand': '印+画', 'original': '原创'}
-                   if zh else {'hand': 'Hand-painted', 'print_hand': 'Print + hand', 'original': 'Original'})[it['process']]
+        process = ({'print': '纯打印 / 微喷', 'hand': '纯手绘', 'print_hand': '印+画', 'original': '原创'}
+                   if zh else {'print': 'Pure print / giclée', 'hand': 'Hand-painted',
+                               'print_hand': 'Print + hand', 'original': 'Original'})[it['process']]
         detail = ('/en/catalog/%s/' if not zh else '/catalog/%s/') % it['id'].lower()
         cards.append(
             '<article class="cat-card" data-topic="%s" data-space="%s" data-process="%s">'
@@ -273,7 +275,7 @@ def catalog_detail_section(lang, item):
 <p class="sec-lead">%s</p>
 <div class="detail-photo"><img src="/assets/cat/%s" alt="%s"></div>
 <div class="detail-facts"><span>%s</span><span>%s cm / %s in</span><span>%s</span></div>
-<table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead>
+<table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead>
 <tbody>%s</tbody></table>
 <p class="src">%s</p>
 <a class="cta-dark" href="%s">%s →</a>
@@ -283,11 +285,11 @@ def catalog_detail_section(lang, item):
         item['id'], _esc(item['cm']), _esc(item['in']),
         _esc(dict((k, z if zh else e) for k, z, e in PROCESS_KEYS)[base_proc]),
         '尺寸（cm）' if zh else 'Size (cm)', '尺寸（in）' if zh else 'Size (in)',
-        '纯手绘' if zh else 'Hand-painted', '印+画' if zh else 'Print + hand',
-        '原创定制' if zh else 'Original',
+        '纯打印 / 微喷' if zh else 'Pure print / giclée', '印+画' if zh else 'Print + hand',
+        '纯手绘' if zh else 'Hand-painted', '原创定制' if zh else 'Original',
         ''.join(rows),
-        ('画面净尺寸；是否含外框、笔触等级与批次数量写进订单后确认。' if zh else
-         'Canvas image area; frame inclusion, brushwork grade and batch quantity are confirmed on the order.'),
+        ('画面净尺寸；是否含外框、笔触等级与批次数量写进订单后确认。3D 立体打印、掐丝珐琅彩等延伸工艺见 <a href="/gongying/">工艺与规格</a>。' if zh else
+         'Canvas image area; frame inclusion, brushwork grade and batch quantity are confirmed on the order. Extended processes such as 3D textured printing and cloisonné enamel are listed on <a href="/en/sourcing/">Processes &amp; Sizes</a>.'),
         '/inquiry/' if zh else '/en/inquiry/',
         '提交采购需求' if zh else 'Send your brief')
 

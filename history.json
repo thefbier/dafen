@@ -1,15 +1,35 @@
 {
-  "note": "以买画方式的变化为线索，记录 2003 年以来大芬油画与大芬油画网的公开节点。",
+  "note": "dafen.cn 自 2003 年以来的几段实际经营与产业节点。",
   "items": [
     {
       "year": "2003",
-      "title_zh": "带一张照片进村，一间间画室量尺寸",
-      "title_en": "One photo, a walk through the studios, a tape measure",
-      "desc_zh": "9 月 27 日注册 dafen.cn，同年「大芬油画网」上线。那会儿买画靠熟人带路：揣着照片或画册进村，看样品、量墙宽、谈笔触，把这套问法搬到网上，就是大芬油画网最初的用处。",
-      "desc_en": "dafen.cn was registered on 27 September 2003 and Dafen Oil Painting went online the same year. Buying then meant following someone through the village with a photograph, measuring the wall and talking through brushwork. Putting those same questions online was the site's first purpose.",
+      "title_zh": "注册 dafen.cn，「大芬油画网」上线",
+      "title_en": "dafen.cn registered; Dafen Oil Painting goes online",
+      "desc_zh": "9 月 27 日注册 dafen.cn，同年「大芬油画网」上线。其后改名「大芬油画交易网」，页面更像一个面向画室与采购方的 B2B 平台：画室可以生成自己的画廊页面，放作品、联系方式与简介，买家按画室找货。",
+      "desc_en": "dafen.cn was registered on 27 September 2003 and Dafen Oil Painting went online the same year. Later operated as Dafen Oil Painting Trading, the site worked as a B2B directory: studios could generate their own gallery pages with works, contact details and profiles, so buyers could source studio by studio.",
       "src_zh": "CNNIC WHOIS · 站内沿革",
       "src_en": "CNNIC WHOIS · site history",
       "url": "/news/2003/"
+    },
+    {
+      "year": "2004",
+      "title_zh": "建起油画工作室，按单排产",
+      "title_en": "An oil painting studio opens for batch orders",
+      "desc_zh": "在大芬建起油画工作室，承接国内酒店配画与出口订单，按房型、尺寸与笔触等级分批生产。同年大芬成为首届深圳文博会唯一分会场，村内有 300 多家画廊、700 多间油画工作室与作坊。",
+      "desc_en": "An oil painting studio opened in Dafen to fill domestic hotel and export orders, producing by room type, size and brushwork grade. The same year Dafen became the only sub-venue of the first Shenzhen Cultural Industries Fair, with over 300 galleries and 700 studios and workshops.",
+      "src_zh": "站内沿革 · 深圳特区报 2004-11-17",
+      "src_en": "Site history · Shenzhen Special Zone Daily, 2004-11-17",
+      "url": "/news/2004/"
+    },
+    {
+      "year": "2007—2008",
+      "title_zh": "办油画厂，成柜出货",
+      "title_en": "An export factory shipping by container",
+      "desc_zh": "2007 到 2008 年开办油画厂，专门生产油画供出口、走货柜。同期大芬年产约 500 万幅，八成以上出口；2008 年海外订单骤减，村里的出口加工开始转向内销与原创。",
+      "desc_en": "From 2007 to 2008 an oil painting factory produced exclusively for export, shipping in container loads. Dafen then turned out around five million paintings a year with over 80% exported. Overseas orders fell sharply in 2008, pushing the village toward domestic sales and original work.",
+      "src_zh": "站内沿革 · 参考消息 / 南都周刊 2009",
+      "src_en": "Site history · Reference News / Southern Metropolis Weekly, 2009",
+      "url": "/news/2008/"
     },
     {
       "year": "2013",
@@ -25,8 +45,8 @@
       "year": "2018",
       "title_zh": "村子有了美术馆，也开始办国际双年展",
       "title_en": "An art museum, and a biennale that looks outward",
-      "desc_zh": "首届深圳大芬国际油画双年展于 2018 年创办，由中国美协与深圳市文联主办、大芬美术馆承办。来大芬看画的人，除了进画室，还多了一处先看当年作品与学术方向的去处。",
-      "desc_en": "The first Dafen International Oil Painting Biennale launched in 2018, presented by the China Artists Association and Shenzhen Federation of Literary and Art Circles at Dafen Art Museum. Buyers gained a place to see what contemporary work in the village looked like before stepping into a studio.",
+      "desc_zh": "大芬美术馆于 2007 年 10 月开业；首届深圳大芬国际油画双年展于 2018 年创办，由中国美协与深圳市文联主办、大芬美术馆承办。来大芬看画的人，除了进画室，还多了一处先看当年作品与学术方向的去处。",
+      "desc_en": "Dafen Art Museum opened in October 2007. The first Dafen International Oil Painting Biennale launched in 2018, presented by the China Artists Association and Shenzhen Federation of Literary and Art Circles at Dafen Art Museum. Buyers gained a place to see contemporary work in the village before stepping into a studio.",
       "src_zh": "中国美协 / 深圳市文联双年展前言 2026-11-10",
       "src_en": "China Artists Association / Shenzhen Fed. of Literary & Art Circles, 2026-11-10",
       "url": "/museum/"
@@ -42,14 +62,14 @@
       "url": "/news/2026/"
     },
     {
-      "year": "今天",
-      "title_zh": "深圳报「60×90」，汉堡报「24×36」",
-      "title_en": "Shenzhen says 60×90 cm; Hamburg says 24×36 in",
-      "desc_zh": "同一幅画进两种单子：酒店客房端景和住宅主墙要的不是同一套尺寸与绷框。把宽高、是否含框、笔触等级与木箱一次写清，才不会量错墙、装错箱。",
-      "desc_en": "The same image goes onto two different orders. A guestroom focal piece and a living-room wall do not share the same dimensions, stretching or crate. Write down width and height, frame inclusion, brushwork grade and packing so the wall and the shipment both match.",
+      "year": "现在",
+      "title_zh": "画面、规格与工艺，在同一张单子里选",
+      "title_en": "Image, size and process in one brief",
+      "desc_zh": "站名恢复「大芬油画网」。图录可按题材、空间与尺寸浏览，看中的画面、常用规格与制作方式直接汇入选样清单，一次发给画室排产。",
+      "desc_en": "The site returned to the name Dafen Oil Painting. References can be browsed by subject, space and size; selected images, standard sizes and production routes collect into one shortlist sent to the studio for production.",
       "src_zh": "",
       "src_en": "",
-      "url": "/guide/"
+      "url": "/catalog/"
     }
   ]
 }

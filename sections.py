@@ -128,14 +128,14 @@ def standard_sizes(lang, start=1):
 <p class="sec-lead">Most hotel, hospitality and retail orders in North America and Europe are specified in inches. Sizes below state canvas image area; frame inclusion is stated separately on the order.</p>
 <table><thead><tr><th>Size (in)</th><th>Metric approx. (cm)</th><th>Typical application</th></tr></thead><tbody>%s</tbody></table>
 <p class="src">1 in = 2.54 cm. Round, arched and custom shapes are quoted by diameter or bounding rectangle.</p></section>
-<section class="section"><div class="sec-head"><span class="num">%s</span><h2>Metric sizes &amp; exact pairs</h2></div>
+<section class="section"><div class="sec-head"><span class="num">%s</span><h2>Metric ↔ inch pairs</h2></div>
 <p class="sec-lead">Domestic and Asian projects often specify centimetres. Use this side-by-side list to keep purchase orders unambiguous across teams.</p>
 <table><thead><tr><th>Standard (in)</th><th>Metric (cm)</th><th>Common use</th></tr></thead><tbody>%s</tbody></table></section>
 <section class="section"><div class="sec-head"><span class="num">%s</span><h2>Quantity bands &amp; delivery structure</h2></div>
 <p class="sec-lead">State units by floor, room type or shipment rather than a vague total. Each band changes packing, labelling and lead time.</p>
 <table><thead><tr><th>Band</th><th>Units</th><th>Production &amp; packing</th></tr></thead><tbody>%s</tbody></table>
 <a class="cta-dark" href="/en/inquiry/">Send your size schedule →</a></section>
-""" % (n1, cm_rows, n2, in_rows, n3, batch_rows)
+""" % (n1, in_rows, n2, cm_rows, n3, batch_rows)
 
 
 def catalog_section(lang):
@@ -166,14 +166,13 @@ def catalog_section(lang):
         cards.append(
             '<article class="cat-card" data-topic="%s" data-space="%s" data-process="%s">'
             '<a href="%s" aria-label="%s"><img src="/assets/cat/%s" alt="%s" loading="lazy">'
-            '<div class="cat-over"><span>%s</span><b>%s × %s cm</b><em>%s × %s in</em></div></a>'
+            '<div class="cat-over"><span>%s</span><b>%s cm</b><em>%s in</em></div></a>'
             '<div class="cat-meta"><span class="cid">%s</span><b>%s</b><span>%s</span></div>'
             '</article>' % (
                 it['topic'], it['space'], it['process'],
                 '/inquiry/' if zh else '/en/inquiry/', _esc(title),
                 it['img'], _esc(title),
                 _esc(process), _esc(it['cm']), _esc(it['in']),
-                _esc(it['cm']), _esc(it['in']),
                 it['id'], _esc(title), _esc(process)))
     lead = ('按题材与空间筛选，每张图录标注常用厘米与英寸规格及工艺档位；点选任意图录可直接按该规格提交询价。'
             if zh else

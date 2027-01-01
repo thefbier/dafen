@@ -34,6 +34,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.97);backdro
 .bar{display:flex;align-items:center;gap:16px;height:64px}
 .brand{font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
 .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:3px}
+.since{font:600 10px Georgia,serif;letter-spacing:.14em;color:var(--muted);margin-left:10px;vertical-align:2px}
 .lang-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:3px;flex:none}
 .lang-switch a{text-decoration:none;font-size:12.5px;font-weight:600;color:var(--muted);padding:5px 13px;border-radius:999px;line-height:1.2}
 .lang-switch a.on{background:var(--ink);color:#fff}
@@ -174,6 +175,29 @@ footer p{margin:6px 0}
 footer a{color:#b9b0a4}
 footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
 
+.cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
+.fbtn:hover{border-color:var(--accent);color:var(--accent)}
+.fbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fsep{width:1px;height:20px;background:var(--line);margin:0 6px}
+.cat-count{margin-left:auto;font-size:12px;color:var(--muted)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat-card{background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.cat-card>a{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#e7dfd2}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.cat-card:hover img{transform:scale(1.04)}
+.cat-over{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(180deg,transparent,rgba(18,16,14,.86));color:#fff;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.cat-over span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#e6c8b6}
+.cat-over b{font-size:13px;font-weight:600}
+.cat-over em{font-size:11.5px;font-style:normal;color:#cfc6b8}
+.cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
+.cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+@media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
+
+
 @media(max-width:980px){
  .trust-grid,.metrics{grid-template-columns:repeat(2,1fr)}
  .trust:nth-child(2),.metric:nth-child(2){border-right:0}
@@ -205,18 +229,18 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
  .banner-img img{height:210px}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "工艺与规格：手绘、印+画与工程配画 | 大芬油画网", "description": "纯手绘、印+画与原创定制的工艺对照、常见场景规格表与八项询价清单。", "url": "https://dafen.cn/gongying/", "dateModified": "2027-01-01", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "大芬油画网", "url": "https://dafen.cn/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "工艺与规格：手绘、印+画与工程配画 | 大芬油画网", "description": "纯手绘、印+画与原创定制的工艺对照、常见场景规格表与八项询价清单。", "url": "https://dafen.cn/gongying/", "dateModified": "2027-01-01", "inLanguage": "zh-CN", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "大芬油画网", "url": "https://dafen.cn/", "foundingDate": "2003-09-27"}}</script>
 </head>
 <body>
 <header>
-  <div class="wrap bar"><a class="brand" href="/"><i></i>大芬油画网</a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/gongying/" class="on">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/guanyu/">资料出处</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
+  <div class="wrap bar"><a class="brand" href="/"><i></i>大芬油画网<span class="since">EST. 2003</span></a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/catalog/">作品图录</a><a href="/gongying/" class="on">工艺与规格</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/guanyu/">资料出处</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/craft-hand.webp')" aria-label="画笔在厚涂油画表面留下颜料起伏">
 <div class="wrap"><span class="kicker">Processes &amp; Specifications</span><h1>选对工艺，再谈价格</h1><p class="sub">纯手绘、印+画、原创定制的成本与交期差一个量级；对照画面肌理与规格表逐项确认。</p>
 <div class="actions"><a class="btn-primary" href="/inquiry/">提交采购需求</a><a class="btn-ghost" href="/gongying/">查看工艺与规格</a></div></div></section><main><div class="wrap"><section class="trust-strip"><div class="trust-grid"><div class="trust"><b>工艺写进订单</b><span>纯手绘、印+画、原创，按实际工艺列名，不靠口头约定。</span></div><div class="trust"><b>六项合成总价</b><span>画布、画框、包装、运费、保价与报关责任一次列清。</span></div><div class="trust"><b>出口级打包</b><span>免熏蒸木箱、防潮、四角护角与保价金额写进订单。</span></div><div class="trust"><b>底图与凭证</b><span>复制授权、作者签名与版权登记方式在生产前确认。</span></div></div></section>
 <section class="section"><div class="sec-head"><span class="num">01</span><h2>三类工艺，一眼分清</h2></div>
-<div class="rows"><div class="row"><div class="row-img"><img src="/assets/craft-hand.webp" alt="商品复制画（行画）" loading="lazy"></div><div><span class="eyebrow">01 · 纯手绘</span><h3>商品复制画（行画）</h3><p>按已有图像手工临摹，可批量生产。画面有真实颜料起伏，笔触等级决定单价。</p><ul><li>适用：酒店客房、连锁空间、批发</li><li>写进订单：尺寸、笔触等级、批量单价、交期、打包</li></ul><div class="tagline">常见规格：50×70 / 60×90cm，几十至数百幅</div></div></div><div class="row reverse"><div class="row-img"><img src="/assets/craft-impasto.webp" alt="数码底图 + 局部手绘" loading="lazy"></div><div><span class="eyebrow">02 · 印+画</span><h3>数码底图 + 局部手绘</h3><p>先数码打印底图，再以颜料局部覆盖笔触；成本可比纯手绘低约三分之二。</p><ul><li>适用：中低价装饰画、大批量工程</li><li>写进订单：标注「印+画」，不得按纯手绘报价</li></ul><div class="tagline">识别要点：底图平滑均匀，手绘颜料浮在印刷层之上</div></div></div><div class="row"><div class="row-img"><img src="/assets/artist-work.webp" alt="原创与纯手绘定制" loading="lazy"></div><div><span class="eyebrow">03 · 原创</span><h3>原创与纯手绘定制</h3><p>独立构图或按照片手绘，附作者签名与相应凭证，含构图沟通与修改轮次。</p><ul><li>适用：肖像、收藏、品牌空间</li><li>写进订单：作者、创作日期、凭证、修改轮次</li></ul><div class="tagline">常见规格：40×50 / 60×80cm，单幅或礼盒</div></div></div></div></section>
+<div class="rows"><div class="row"><div class="row-img"><img src="/assets/craft-hand.webp" alt="商品复制画（行画）" loading="lazy"></div><div><span class="eyebrow">01 · 纯手绘</span><h3>商品复制画（行画）</h3><p>按已有图像手工临摹，可批量生产。画面有真实颜料起伏，笔触等级决定单价。</p><ul><li>适用：酒店客房、连锁空间、批发</li><li>写进订单：尺寸、笔触等级、批量单价、交期、打包</li></ul><div class="tagline">常用规格：50×70 / 60×80 / 60×90 / 80×120 cm；海外 20×28 / 24×36 / 32×48 in；20–500 幅按房型分批</div></div></div><div class="row reverse"><div class="row-img"><img src="/assets/craft-impasto.webp" alt="数码底图 + 局部手绘" loading="lazy"></div><div><span class="eyebrow">02 · 印+画</span><h3>数码底图 + 局部手绘</h3><p>先数码打印底图，再以颜料局部覆盖笔触；成本可比纯手绘低约三分之二。</p><ul><li>适用：中低价装饰画、大批量工程</li><li>写进订单：标注「印+画」，不得按纯手绘报价</li></ul><div class="tagline">识别要点：底图平滑均匀，手绘颜料浮在印刷层之上</div></div></div><div class="row"><div class="row-img"><img src="/assets/artist-work.webp" alt="原创与纯手绘定制" loading="lazy"></div><div><span class="eyebrow">03 · 原创</span><h3>原创与纯手绘定制</h3><p>独立构图或按照片手绘，附作者签名与相应凭证，含构图沟通与修改轮次。</p><ul><li>适用：肖像、收藏、品牌空间</li><li>写进订单：作者、创作日期、凭证、修改轮次</li></ul><div class="tagline">常用规格：40×50 / 50×70 / 60×80 cm（16×20 / 20×28 / 24×32 in），单幅或礼盒</div></div></div></div></section>
 <section class="section"><div class="sec-head"><span class="num">02</span><h2>询价八项清单</h2></div>
 <p class="sec-lead">逐项列进采购需求或订单，报价周期通常能少一轮往返。</p>
 <ol>
@@ -229,21 +253,34 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
 <li><b>凭证</b>：作者签名、证书、版权登记或 TSA 时间戳的核验方式。</li>
 <li><b>总价与付款节点</b>：画、框、包装、运、保合成一个总价，约定定金与尾款。</li>
 </ol></section>
-<section class="section"><div class="sec-head"><span class="num">03</span><h2>常见场景的规格写法</h2></div>
+
+<section class="section"><div class="sec-head"><span class="num">04</span><h2>国内常用公制规格（cm）</h2></div>
+<p class="sec-lead">以下为国内酒店工程、住宅与批发备货最常下单的画布尺寸；尺寸指画面净尺寸，是否含外框在订单中另行注明。</p>
+<table><thead><tr><th>净尺寸（cm）</th><th>近似英制（in）</th><th>常见用途</th></tr></thead><tbody><tr><td><b>30×40 cm</b></td><td>12×16 in</td><td>小幅 / 零售、样板间、连画</td></tr><tr><td><b>40×50 cm</b></td><td>16×20 in</td><td>肖像、礼品、桌面与玄关</td></tr><tr><td><b>40×60 cm</b></td><td>16×24 in</td><td>竖幅装饰、床头、走廊</td></tr><tr><td><b>50×60 cm</b></td><td>20×24 in</td><td>客房小幅、公寓配画</td></tr><tr><td><b>50×70 cm</b></td><td>20×28 in</td><td>酒店客房主规格、批量工程</td></tr><tr><td><b>60×80 cm</b></td><td>24×32 in</td><td>客厅、餐厅、套房主墙</td></tr><tr><td><b>60×90 cm</b></td><td>24×36 in</td><td>酒店客房与连锁标准规格</td></tr><tr><td><b>70×100 cm</b></td><td>28×40 in</td><td>大堂、宴会厅、竖幅端景</td></tr><tr><td><b>80×100 cm</b></td><td>32×40 in</td><td>客厅主画、商业空间</td></tr><tr><td><b>80×120 cm</b></td><td>32×48 in</td><td>酒店大堂、公共空间、横幅</td></tr><tr><td><b>90×120 cm</b></td><td>36×48 in</td><td>大堂与主背景墙</td></tr><tr><td><b>100×120 cm</b></td><td>40×48 in</td><td>大幅墙面、双拼组合</td></tr><tr><td><b>100×150 cm</b></td><td>40×60 in</td><td>度假酒店、大堂横幅</td></tr><tr><td><b>120×160 cm</b></td><td>48×64 in</td><td>整面墙主画、商业大堂</td></tr><tr><td><b>120×180 cm</b></td><td>48×72 in</td><td>超大规格、分体打包发运</td></tr><tr><td><b>150×200 cm</b></td><td>60×80 in</td><td>大堂巨幅、木箱独立发运</td></tr></tbody></table>
+<p class="src">圆形与异形按直径或外接矩形另计；1 in = 2.54 cm，上表英制为最接近的常用画框规格。</p></section>
+<section class="section"><div class="sec-head"><span class="num">05</span><h2>海外常用英制规格（in）</h2></div>
+<p class="sec-lead">欧美酒店与零售采购常按英寸报单，下列为常见画框与工程尺寸及其公制近似值，方便两边对照不下错单。</p>
+<table><thead><tr><th>常用尺寸（in）</th><th>近似公制（cm）</th><th>典型场景</th></tr></thead><tbody><tr><td><b>8×10 in</b></td><td>20×25 cm</td><td>Small frame / gift / shelf</td></tr><tr><td><b>11×14 in</b></td><td>28×36 cm</td><td>Guestroom accent / retail</td></tr><tr><td><b>12×16 in</b></td><td>30×40 cm</td><td>Standard retail / small wall</td></tr><tr><td><b>16×20 in</b></td><td>40×50 cm</td><td>Guestroom &amp; portrait standard</td></tr><tr><td><b>16×24 in</b></td><td>40×60 cm</td><td>Vertical hallway / headboard</td></tr><tr><td><b>18×24 in</b></td><td>45×60 cm</td><td>Hotel room set</td></tr><tr><td><b>20×24 in</b></td><td>50×60 cm</td><td>Hospitality &amp; apartment</td></tr><tr><td><b>20×30 in</b></td><td>50×75 cm</td><td>US hospitality standard</td></tr><tr><td><b>24×36 in</b></td><td>60×90 cm</td><td>Hotel / chain standard</td></tr><tr><td><b>30×40 in</b></td><td>75×100 cm</td><td>Suite / restaurant</td></tr><tr><td><b>36×48 in</b></td><td>90×120 cm</td><td>Lobby &amp; feature wall</td></tr><tr><td><b>40×60 in</b></td><td>100×150 cm</td><td>Large hotel lobby</td></tr><tr><td><b>48×72 in</b></td><td>120×180 cm</td><td>Statement piece, crated</td></tr></tbody></table></section>
+<section class="section"><div class="sec-head"><span class="num">06</span><h2>批量档位与交付写法</h2></div>
+<p class="sec-lead">数量按楼层、房型或批次写明，避免笼统写「若干幅」造成报价口径不一致。</p>
+<table><thead><tr><th>档位</th><th>常用幅数</th><th>生产与打包要点</th></tr></thead><tbody><tr><td><b>打样 / 单幅</b></td><td>1–3 幅</td><td>先定笔触等级与色调，批量前确认样画</td></tr><tr><td><b>单房型 / 小批量</b></td><td>10–50 幅</td><td>同一底图与规格，统一绷框、批次色差控制</td></tr><tr><td><b>单店客房配画</b></td><td>50–200 幅</td><td>按房型分规格，分层打包、分批交付</td></tr><tr><td><b>连锁 / 批发备货</b></td><td>200–500 幅</td><td>多规格混款，逐幅独立包装与编号</td></tr><tr><td><b>整店工程 / 大宗</b></td><td>500 幅以上</td><td>按楼层与区域排产，免熏蒸木箱分批发运</td></tr></tbody></table>
+<a class="cta-dark" href="/inquiry/">按规格与幅数提交需求 →</a></section>
+
+<section class="section"><div class="sec-head"><span class="num">07</span><h2>常见场景的规格写法</h2></div>
 <table><thead><tr><th>场景</th><th>常见尺寸与数量</th><th>优先确认</th></tr></thead><tbody>
-<tr><td>酒店客房</td><td>50×70 / 60×90cm，几十至数百幅</td><td>笔触等级、批次色差、统一绷框、木箱发运</td></tr>
-<tr><td>餐厅 / 商业空间</td><td>80×120cm 以上，按墙面定位</td><td>主题与色系、大幅面拼接、阻燃与防潮要求</td></tr>
-<tr><td>零售 / 批发备货</td><td>30×40 至 60×80cm，混款成批</td><td>工艺分层、单幅独立包装、混款比例</td></tr>
-<tr><td>肖像 / 个性定制</td><td>40×50 / 60×80cm，单幅或礼盒</td><td>照片清晰度、构图确认、修改轮次、签名</td></tr>
+<tr><td>酒店客房</td><td>50×70 / 60×90 cm（20×28 / 24×36 in），20–500 幅按房型分批</td><td>笔触等级、批次色差、统一绷框、木箱发运</td></tr>
+<tr><td>餐厅 / 商业空间</td><td>80×120 / 90×120 / 100×150 / 120×180 cm（32×48 / 36×48 / 40×60 / 48×72 in）</td><td>主题与色系、大幅面拼接、阻燃与防潮要求</td></tr>
+<tr><td>零售 / 批发备货</td><td>30×40 / 40×50 / 40×60 / 50×60 / 60×80 cm（12×16 / 16×20 / 16×24 / 20×24 / 24×32 in）</td><td>工艺分层、单幅独立包装、混款比例</td></tr>
+<tr><td>肖像 / 个性定制</td><td>40×50 / 50×70 / 60×80 cm（16×20 / 20×28 / 24×32 in），单幅或礼盒</td><td>照片清晰度、构图确认、修改轮次、签名</td></tr>
 </tbody></table>
 <p class="src">尺寸与数量为常见采购区间，不是统一报价标准；实际交期与单价随画面复杂度、笔触等级与排产档期变化，以当日确认为准。
 数据核查日期：2027-01-01。出处：南方日报 2026-11-27；人民网 / 中国经济网（TSA 时间戳）。</p>
 <a class="cta-dark" href="/inquiry/">按清单提交采购需求 →</a></section>
 </div></main>
 <footer><div class="wrap">
-<p>公开资料整理页，与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告与订单约定为准。</p>
-<p>信息更新：2027-01-01 · dafen.cn · <a href="/news/">产业动态</a> · <a href="/guanyu/">资料出处</a> · <a href="/inquiry/">提交需求</a></p>
-<p class="credits">图片来源：KUADROS、Pexels、Wikimedia Commons、Evendo、Paunkovic 等公开摄影资料，仅作工艺与场景示意，不对应具体画作或作者。</p>
+<p>与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告与订单约定为准。</p>
+<p>大芬油画网 · 自 2003 年 · dafen.cn · <a href="/news/">产业动态</a> · <a href="/guanyu/">部分资料出处</a> · <a href="/inquiry/">提交需求</a></p>
+<p class="credits">部分图片来源：KUADROS、Pexels、Wikimedia Commons、Evendo、Paunkovic。</p>
 </div></footer>
 
 <script>
@@ -264,6 +301,30 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
       })
       .catch(function(){msg.className='err';msg.textContent=en?'Could not send. Please retry.':'发送未成功，请重试。'});
   });
+})();
+</script>
+
+
+<script>
+(function(){
+  var box=document.getElementById('cat-filter'),grid=document.getElementById('cat-grid'),cnt=document.getElementById('cat-count');
+  if(!box||!grid) return;
+  var state={topic:'all',space:'all'},cards=[].slice.call(grid.querySelectorAll('.cat-card'));
+  function apply(){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(state.topic==='all'||c.dataset.topic===state.topic)&&(state.space==='all'||c.dataset.space===state.space);
+      c.style.display=ok?'':'none'; if(ok) n++;
+    });
+    cnt.textContent=String(n)+' / '+String(cards.length);
+  }
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('.fbtn'); if(!b) return;
+    var g=b.dataset.group; state[g]=b.dataset.value;
+    [].slice.call(box.querySelectorAll('.fbtn[data-group="'+g+'"]')).forEach(function(x){x.classList.toggle('on',x===b)});
+    apply();
+  });
+  apply();
 })();
 </script>
 

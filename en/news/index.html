@@ -34,6 +34,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.97);backdro
 .bar{display:flex;align-items:center;gap:16px;height:64px}
 .brand{font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
 .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:3px}
+.since{font:600 10px Georgia,serif;letter-spacing:.14em;color:var(--muted);margin-left:10px;vertical-align:2px}
 .lang-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:3px;flex:none}
 .lang-switch a{text-decoration:none;font-size:12.5px;font-weight:600;color:var(--muted);padding:5px 13px;border-radius:999px;line-height:1.2}
 .lang-switch a.on{background:var(--ink);color:#fff}
@@ -174,6 +175,29 @@ footer p{margin:6px 0}
 footer a{color:#b9b0a4}
 footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
 
+.cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
+.fbtn:hover{border-color:var(--accent);color:var(--accent)}
+.fbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fsep{width:1px;height:20px;background:var(--line);margin:0 6px}
+.cat-count{margin-left:auto;font-size:12px;color:var(--muted)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat-card{background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.cat-card>a{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#e7dfd2}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.cat-card:hover img{transform:scale(1.04)}
+.cat-over{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(180deg,transparent,rgba(18,16,14,.86));color:#fff;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.cat-over span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#e6c8b6}
+.cat-over b{font-size:13px;font-weight:600}
+.cat-over em{font-size:11.5px;font-style:normal;color:#cfc6b8}
+.cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
+.cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+@media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
+
+
 @media(max-width:980px){
  .trust-grid,.metrics{grid-template-columns:repeat(2,1fr)}
  .trust:nth-child(2),.metric:nth-child(2){border-right:0}
@@ -205,20 +229,20 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
  .banner-img img{height:210px}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Industry Notes | Dafen Oil Painting", "description": "Verified notes on Dafen exhibitions, departure tax refunds, foreign-card acceptance, industry base and copyright compliance.", "url": "https://dafen.cn/en/news/", "dateModified": "2027-01-01", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "Dafen Oil Painting", "url": "https://dafen.cn/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Industry Notes | Dafen Oil Painting", "description": "Verified notes on Dafen exhibitions, departure tax refunds, foreign-card acceptance, industry base and copyright compliance.", "url": "https://dafen.cn/en/news/", "dateModified": "2027-01-01", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "Dafen Oil Painting", "url": "https://dafen.cn/", "foundingDate": "2003-09-27"}}</script>
 </head>
 <body>
 <header>
-  <div class="wrap bar"><a class="brand" href="/en/"><i></i>Dafen Oil Painting</a><div class="lang-switch"><a href="/en/" class="on">EN</a><a href="/">中文</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/sourcing/">Processes & Sizes</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/" class="on">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
+  <div class="wrap bar"><a class="brand" href="/en/"><i></i>Dafen Oil Painting<span class="since">EST. 2003</span></a><div class="lang-switch"><a href="/en/" class="on">EN</a><a href="/">中文</a></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/catalog/">Catalogue</a><a href="/en/sourcing/">Processes & Sizes</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/" class="on">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/scene-hotel.webp')" aria-label="Large oil painting installed in a hotel interior">
 <div class="wrap"><span class="kicker">Dafen Oil Painting · Industry Notes</span><h1>What is happening in Dafen</h1><p class="sub">Verified public notes, each with institution, title and check date.</p>
 <div class="actions"><a class="btn-primary" href="/en/inquiry/">Start a brief</a><a class="btn-ghost" href="/en/sourcing/">Explore processes</a></div></div></section><main><div class="wrap"><section class="section"><div class="sec-head"><span class="num">01</span><h2>Verified industry notes</h2></div><article class="news-item"><div class="news-meta"><span>2026-11-27</span><span>Buying &amp; Payments</span><span>2026-11-27</span></div><h3>Departure tax refund and foreign-card acceptance now available in Dafen</h3><p>Dafen's first departure tax refund shop opened in August 2026; by November, 10 merchants accepted foreign payment cards with 5,867 card settlements recorded. The same report put Dafen's 2026 oil painting output at RMB 3.5 billion, easing on-site sampling and payment for overseas buyers.</p><div class="src">Source：南方日报 2026-11-27 报道（站内既有核查出处） · Checked 2026-12-30</div></article><article class="news-item"><div class="news-meta"><span>2026-11-10</span><span>Exhibitions</span><span>2026-11-10</span></div><h3>5th Shenzhen Dafen International Oil Painting Biennale opens through 28 Feb 2027</h3><p>Themed &quot;Diversity and Integration&quot;, the biennale shows 147 works from 52 countries and regions, selected from 4,881 submissions by artists from 85 countries and regions. The main exhibition is at Dafen Art Museum, with a collectors' show, salon and evening gallery walk across the village.</p><div class="src">Source：龙岗政府在线《第五届深圳大芬国际油画双年展开幕》 · Checked 2027-01-01</div></article><article class="news-item"><div class="news-meta"><span>2026 年 11 月</span><span>Industry Base</span><span>2026 年 11 月</span></div><h3>Dafen village trade training distinguishes originals, reproductions and hand-painted work</h3><p>Ahead of APEC meetings in Shenzhen, Buji sub-district and the Dafen Oil Painting Village Cultural Development Center ran language and reception training for gallery owners. The center described a base of over 1,200 galleries and 20,000 art workers, and separate wording for originals, reproductions and hand-painting sessions.</p><div class="src">Source：龙岗政府在线《画笔绘万象，礼仪迎宾朋：大芬社区全员「充电」迎接 APEC》 · Checked 2027-01-01</div></article><article class="news-item"><div class="news-meta"><span>2026 年</span><span>Rights &amp; Compliance</span><span>2026 年</span></div><h3>Dafen runs AI-and-copyright compliance sessions for art businesses</h3><p>Longgang District Justice Bureau and Buji sub-district held an AI and art compliance session at Dafen Art Museum. Lawyers covered AI-generated image copyright, derivative-work infringement, copyright registration and commercial use — relevant when specifying source-image rights in an order.</p><div class="src">Source：龙岗政府在线《龙岗区推出「画说法治·芬响平安」普法品牌，以「AI+艺术」探索法治护航文创产业新路径》 · Checked 2027-01-01</div></article><p class="src">Items are factual notes from public reporting, with institution, title and check date; opening hours, tax rules and settlement methods follow current official notices.</p></section></div></main>
 <footer><div class="wrap">
-<p>Public reference compilation; not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
-<p>Information updated: 2027-01-01 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
-<p class="credits">Image credits: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic (publicly available photographs, illustrative only).</p>
+<p>Not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
+<p>Dafen Oil Painting · online since 2003 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
+<p class="credits">Selected image sources: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic.</p>
 </div></footer>
 
 <script>
@@ -239,6 +263,30 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
       })
       .catch(function(){msg.className='err';msg.textContent=en?'Could not send. Please retry.':'发送未成功，请重试。'});
   });
+})();
+</script>
+
+
+<script>
+(function(){
+  var box=document.getElementById('cat-filter'),grid=document.getElementById('cat-grid'),cnt=document.getElementById('cat-count');
+  if(!box||!grid) return;
+  var state={topic:'all',space:'all'},cards=[].slice.call(grid.querySelectorAll('.cat-card'));
+  function apply(){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(state.topic==='all'||c.dataset.topic===state.topic)&&(state.space==='all'||c.dataset.space===state.space);
+      c.style.display=ok?'':'none'; if(ok) n++;
+    });
+    cnt.textContent=String(n)+' / '+String(cards.length);
+  }
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('.fbtn'); if(!b) return;
+    var g=b.dataset.group; state[g]=b.dataset.value;
+    [].slice.call(box.querySelectorAll('.fbtn[data-group="'+g+'"]')).forEach(function(x){x.classList.toggle('on',x===b)});
+    apply();
+  });
+  apply();
 })();
 </script>
 

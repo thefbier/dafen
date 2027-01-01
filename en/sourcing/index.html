@@ -34,6 +34,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(247,244,238,.97);backdro
 .bar{display:flex;align-items:center;gap:16px;height:64px}
 .brand{font-weight:700;font-size:20px;letter-spacing:.06em;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
 .brand i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:3px}
+.since{font:600 10px Georgia,serif;letter-spacing:.14em;color:var(--muted);margin-left:10px;vertical-align:2px}
 .lang-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid var(--line);border-radius:999px;background:var(--card);padding:3px;flex:none}
 .lang-switch a{text-decoration:none;font-size:12.5px;font-weight:600;color:var(--muted);padding:5px 13px;border-radius:999px;line-height:1.2}
 .lang-switch a.on{background:var(--ink);color:#fff}
@@ -174,6 +175,29 @@ footer p{margin:6px 0}
 footer a{color:#b9b0a4}
 footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
 
+.cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
+.fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
+.fbtn:hover{border-color:var(--accent);color:var(--accent)}
+.fbtn.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.fsep{width:1px;height:20px;background:var(--line);margin:0 6px}
+.cat-count{margin-left:auto;font-size:12px;color:var(--muted)}
+.cat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.cat-card{background:var(--card);border:1px solid var(--line);border-radius:2px;overflow:hidden}
+.cat-card>a{display:block;position:relative;aspect-ratio:4/3;overflow:hidden;background:#e7dfd2}
+.cat-card img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease}
+.cat-card:hover img{transform:scale(1.04)}
+.cat-over{position:absolute;left:0;right:0;bottom:0;padding:24px 14px 12px;background:linear-gradient(180deg,transparent,rgba(18,16,14,.86));color:#fff;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline}
+.cat-over span{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#e6c8b6}
+.cat-over b{font-size:13px;font-weight:600}
+.cat-over em{font-size:11.5px;font-style:normal;color:#cfc6b8}
+.cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
+.cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
+.cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+@media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
+
+
 @media(max-width:980px){
  .trust-grid,.metrics{grid-template-columns:repeat(2,1fr)}
  .trust:nth-child(2),.metric:nth-child(2){border-right:0}
@@ -205,18 +229,18 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
  .banner-img img{height:210px}
 }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Processes, Sizes & RFQ | Dafen Oil Painting", "description": "Compare hand-painted, print+hand and original work; eight-point RFQ checklist and typical specifications for overseas art buyers.", "url": "https://dafen.cn/en/sourcing/", "dateModified": "2027-01-01", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "Dafen Oil Painting", "url": "https://dafen.cn/"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Processes, Sizes & RFQ | Dafen Oil Painting", "description": "Compare hand-painted, print+hand and original work; eight-point RFQ checklist and typical specifications for overseas art buyers.", "url": "https://dafen.cn/en/sourcing/", "dateModified": "2027-01-01", "inLanguage": "en", "isPartOf": {"@type": "WebSite", "name": "dafen.cn", "url": "https://dafen.cn/"}, "publisher": {"@type": "Organization", "name": "Dafen Oil Painting", "url": "https://dafen.cn/", "foundingDate": "2003-09-27"}}</script>
 </head>
 <body>
 <header>
-  <div class="wrap bar"><a class="brand" href="/en/"><i></i>Dafen Oil Painting</a><div class="lang-switch"><a href="/en/" class="on">EN</a><a href="/">中文</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/sourcing/" class="on">Processes & Sizes</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
+  <div class="wrap bar"><a class="brand" href="/en/"><i></i>Dafen Oil Painting<span class="since">EST. 2003</span></a><div class="lang-switch"><a href="/en/" class="on">EN</a><a href="/">中文</a></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/catalog/">Catalogue</a><a href="/en/sourcing/" class="on">Processes & Sizes</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/craft-hand.webp')" aria-label="Hand-applied oil paint with visible relief">
 <div class="wrap"><span class="kicker">Processes &amp; Sizes</span><h1>Specify the work before you price it</h1><p class="sub">Process, brushwork grade, dimensions and framing determine cost and lead time. Put each one in writing.</p>
 <div class="actions"><a class="btn-primary" href="/en/inquiry/">Start a brief</a><a class="btn-ghost" href="/en/sourcing/">Explore processes</a></div></div></section><main><div class="wrap"><section class="trust-strip"><div class="trust-grid"><div class="trust"><b>Process in writing</b><span>Hand-painted, print + hand or original — named on the order, never verbal.</span></div><div class="trust"><b>Six cost items, one total</b><span>Canvas, frame, crating, freight, insurance and duty responsibility stated upfront.</span></div><div class="trust"><b>Export-grade crating</b><span>Fumigation-free wooden crates, moisture barrier, corner guards and insured value.</span></div><div class="trust"><b>Rights &amp; provenance</b><span>Source-image rights, artist signature and registration records specified before production.</span></div></div></section>
 <section class="section"><div class="sec-head"><span class="num">01</span><h2>Three processes, three tiers</h2></div>
-<div class="rows"><div class="row"><div class="row-img"><img src="/assets/craft-hand.webp" alt="Hand-painted reproductions" loading="lazy"></div><div><span class="eyebrow">01 · Fully hand-painted</span><h3>Hand-painted reproductions</h3><p>Painted by hand from an existing image, repeatable in batches. Real paint relief under raking light; brushwork grade sets the unit price.</p><ul><li>Best for: hotel rooms, chain interiors, wholesale</li><li>Put in the order: size, brushwork grade, batch price, lead time, packing</li></ul><div class="tagline">Typical use: 50×70 / 60×90 cm, tens to hundreds of pieces</div></div></div><div class="row reverse"><div class="row-img"><img src="/assets/craft-impasto.webp" alt="Giclée base with hand-applied oil texture" loading="lazy"></div><div><span class="eyebrow">02 · Print + hand</span><h3>Giclée base with hand-applied oil texture</h3><p>A digital base with local hand-painted strokes over the print layer. Cost can be roughly two-thirds below fully hand-painted work.</p><ul><li>Best for: mid-budget decorative art and volume projects</li><li>Put in the order: label explicitly as &quot;print + hand&quot;, never quote as fully hand-painted</li></ul><div class="tagline">Visible boundary: smooth printed ground vs. raised hand-painted strokes</div></div></div><div class="row"><div class="row-img"><img src="/assets/artist-work.webp" alt="Original composition &amp; custom portrait" loading="lazy"></div><div><span class="eyebrow">03 · Original</span><h3>Original composition &amp; custom portrait</h3><p>Independent composition or photo-to-canvas work with artist signature, provenance record and agreed revision rounds.</p><ul><li>Best for: portraits, collectors, brand spaces</li><li>Put in the order: artist name, creation date, signature, rights record, revisions</li></ul><div class="tagline">Typical use: 40×50 / 60×80 cm, single piece or gift edition</div></div></div></div></section>
+<div class="rows"><div class="row"><div class="row-img"><img src="/assets/craft-hand.webp" alt="Hand-painted reproductions" loading="lazy"></div><div><span class="eyebrow">01 · Fully hand-painted</span><h3>Hand-painted reproductions</h3><p>Painted by hand from an existing image, repeatable in batches. Real paint relief under raking light; brushwork grade sets the unit price.</p><ul><li>Best for: hotel rooms, chain interiors, wholesale</li><li>Put in the order: size, brushwork grade, batch price, lead time, packing</li></ul><div class="tagline">Common sizes: 20×28 / 24×36 / 32×48 in (50×70 / 60×90 / 80×120 cm); 20–500 pcs by room type</div></div></div><div class="row reverse"><div class="row-img"><img src="/assets/craft-impasto.webp" alt="Giclée base with hand-applied oil texture" loading="lazy"></div><div><span class="eyebrow">02 · Print + hand</span><h3>Giclée base with hand-applied oil texture</h3><p>A digital base with local hand-painted strokes over the print layer. Cost can be roughly two-thirds below fully hand-painted work.</p><ul><li>Best for: mid-budget decorative art and volume projects</li><li>Put in the order: label explicitly as &quot;print + hand&quot;, never quote as fully hand-painted</li></ul><div class="tagline">Visible boundary: smooth printed ground vs. raised hand-painted strokes</div></div></div><div class="row"><div class="row-img"><img src="/assets/artist-work.webp" alt="Original composition &amp; custom portrait" loading="lazy"></div><div><span class="eyebrow">03 · Original</span><h3>Original composition &amp; custom portrait</h3><p>Independent composition or photo-to-canvas work with artist signature, provenance record and agreed revision rounds.</p><ul><li>Best for: portraits, collectors, brand spaces</li><li>Put in the order: artist name, creation date, signature, rights record, revisions</li></ul><div class="tagline">Common sizes: 16×20 / 20×28 / 24×32 in (40×50 / 50×70 / 60×80 cm), single or gift edition</div></div></div></div></section>
 <section class="section"><div class="sec-head"><span class="num">02</span><h2>Eight-point RFQ checklist</h2></div>
 <p class="sec-lead">Copy these eight lines into your brief or purchase order. Each omitted line adds one more assumptions round to your quote.</p>
 <ol>
@@ -229,21 +253,34 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
 <li><b>Provenance</b>: signature, certificate, copyright registration or TSA trusted timestamp verification.</li>
 <li><b>All-in price &amp; milestones</b>: canvas + frame + crating + freight + insurance as one total, with deposit and balance terms.</li>
 </ol></section>
-<section class="section"><div class="sec-head"><span class="num">03</span><h2>Typical project specifications</h2></div>
+
+<section class="section"><div class="sec-head"><span class="num">04</span><h2>Standard sizes in inches</h2></div>
+<p class="sec-lead">Most hotel, hospitality and retail orders in North America and Europe are specified in inches. Sizes below state canvas image area; frame inclusion is stated separately on the order.</p>
+<table><thead><tr><th>Size (in)</th><th>Metric approx. (cm)</th><th>Typical application</th></tr></thead><tbody><tr><td><b>12×16 in</b></td><td>30×40 cm</td><td>Small retail / showroom / diptych</td></tr><tr><td><b>16×20 in</b></td><td>40×50 cm</td><td>Portrait / gift / entryway</td></tr><tr><td><b>16×24 in</b></td><td>40×60 cm</td><td>Vertical decor / headboard</td></tr><tr><td><b>20×24 in</b></td><td>50×60 cm</td><td>Guestroom accent / apartment</td></tr><tr><td><b>20×28 in</b></td><td>50×70 cm</td><td>Hotel guestroom standard</td></tr><tr><td><b>24×32 in</b></td><td>60×80 cm</td><td>Living room / suite wall</td></tr><tr><td><b>24×36 in</b></td><td>60×90 cm</td><td>Hotel &amp; chain standard</td></tr><tr><td><b>28×40 in</b></td><td>70×100 cm</td><td>Lobby / vertical focal wall</td></tr><tr><td><b>32×40 in</b></td><td>80×100 cm</td><td>Living room / commercial</td></tr><tr><td><b>32×48 in</b></td><td>80×120 cm</td><td>Hotel lobby / wide wall</td></tr><tr><td><b>36×48 in</b></td><td>90×120 cm</td><td>Feature wall / lobby</td></tr><tr><td><b>40×48 in</b></td><td>100×120 cm</td><td>Large wall / paired set</td></tr><tr><td><b>40×60 in</b></td><td>100×150 cm</td><td>Resort lobby / wide panorama</td></tr><tr><td><b>48×64 in</b></td><td>120×160 cm</td><td>Full wall / hotel lobby</td></tr><tr><td><b>48×72 in</b></td><td>120×180 cm</td><td>Statement piece / crated</td></tr><tr><td><b>60×80 in</b></td><td>150×200 cm</td><td>Grand lobby / single crate</td></tr></tbody></table>
+<p class="src">1 in = 2.54 cm. Round, arched and custom shapes are quoted by diameter or bounding rectangle.</p></section>
+<section class="section"><div class="sec-head"><span class="num">05</span><h2>Metric sizes &amp; exact pairs</h2></div>
+<p class="sec-lead">Domestic and Asian projects often specify centimetres. Use this side-by-side list to keep purchase orders unambiguous across teams.</p>
+<table><thead><tr><th>Standard (in)</th><th>Metric (cm)</th><th>Common use</th></tr></thead><tbody><tr><td><b>8×10 in</b></td><td>20×25 cm</td><td>Small frame / gift / shelf</td></tr><tr><td><b>11×14 in</b></td><td>28×36 cm</td><td>Guestroom accent / retail</td></tr><tr><td><b>12×16 in</b></td><td>30×40 cm</td><td>Standard retail / small wall</td></tr><tr><td><b>16×20 in</b></td><td>40×50 cm</td><td>Guestroom &amp; portrait standard</td></tr><tr><td><b>16×24 in</b></td><td>40×60 cm</td><td>Vertical hallway / headboard</td></tr><tr><td><b>18×24 in</b></td><td>45×60 cm</td><td>Hotel room set</td></tr><tr><td><b>20×24 in</b></td><td>50×60 cm</td><td>Hospitality &amp; apartment</td></tr><tr><td><b>20×30 in</b></td><td>50×75 cm</td><td>US hospitality standard</td></tr><tr><td><b>24×36 in</b></td><td>60×90 cm</td><td>Hotel / chain standard</td></tr><tr><td><b>30×40 in</b></td><td>75×100 cm</td><td>Suite / restaurant</td></tr><tr><td><b>36×48 in</b></td><td>90×120 cm</td><td>Lobby &amp; feature wall</td></tr><tr><td><b>40×60 in</b></td><td>100×150 cm</td><td>Large hotel lobby</td></tr><tr><td><b>48×72 in</b></td><td>120×180 cm</td><td>Statement piece, crated</td></tr></tbody></table></section>
+<section class="section"><div class="sec-head"><span class="num">06</span><h2>Quantity bands &amp; delivery structure</h2></div>
+<p class="sec-lead">State units by floor, room type or shipment rather than a vague total. Each band changes packing, labelling and lead time.</p>
+<table><thead><tr><th>Band</th><th>Units</th><th>Production &amp; packing</th></tr></thead><tbody><tr><td><b>Sample / single</b></td><td>1–3 pcs</td><td>Approve brushwork grade and palette before volume</td></tr><tr><td><b>Room type / small batch</b></td><td>10–50 pcs</td><td>Same image and size, uniform stretching and batch tone</td></tr><tr><td><b>Single hotel property</b></td><td>50–200 pcs</td><td>Split by room type, layered packing, staged delivery</td></tr><tr><td><b>Chain / wholesale stock</b></td><td>200–500 pcs</td><td>Mixed sizes and subjects, individually wrapped and numbered</td></tr><tr><td><b>Full property / volume</b></td><td>500+ pcs</td><td>Scheduled by floor and zone, fumigation-free crates in shipments</td></tr></tbody></table>
+<a class="cta-dark" href="/en/inquiry/">Send your size schedule →</a></section>
+
+<section class="section"><div class="sec-head"><span class="num">07</span><h2>Typical project specifications</h2></div>
 <table><thead><tr><th>Application</th><th>Common size &amp; quantity</th><th>Confirm first</th></tr></thead><tbody>
-<tr><td>Hotel guest rooms</td><td>50×70 / 60×90 cm, tens to hundreds</td><td>Brushwork grade, batch colour consistency, uniform stretching, crating</td></tr>
-<tr><td>Restaurants &amp; commercial</td><td>80×120 cm and above, wall-specific</td><td>Theme and palette, large-format joins, fire and moisture requirements</td></tr>
-<tr><td>Retail &amp; wholesale stock</td><td>30×40 to 60×80 cm, mixed batches</td><td>Process tiers, individual wrapping, mix ratios</td></tr>
-<tr><td>Portraits &amp; personal gifts</td><td>40×50 / 60×80 cm, single or boxed</td><td>Photo resolution, composition approval, revision rounds, signature</td></tr>
+<tr><td>Hotel guest rooms</td><td>20×28 / 24×36 in (50×70 / 60×90 cm), 20–500 pcs by room type</td><td>Brushwork grade, batch colour consistency, uniform stretching, crating</td></tr>
+<tr><td>Restaurants &amp; commercial</td><td>32×48 / 36×48 / 40×60 / 48×72 in (80×120 / 90×120 / 100×150 / 120×180 cm)</td><td>Theme and palette, large-format joins, fire and moisture requirements</td></tr>
+<tr><td>Retail &amp; wholesale stock</td><td>12×16 / 16×20 / 16×24 / 20×24 / 24×32 in (30×40 / 40×50 / 40×60 / 50×60 / 60×80 cm)</td><td>Process tiers, individual wrapping, mix ratios</td></tr>
+<tr><td>Portraits &amp; personal gifts</td><td>16×20 / 20×28 / 24×32 in (40×50 / 50×70 / 60×80 cm), single or boxed</td><td>Photo resolution, composition approval, revision rounds, signature</td></tr>
 </tbody></table>
 <p class="src">Sizes and quantities are common purchasing ranges, not a standard quotation. Lead time and unit price vary with image complexity, brushwork grade and production slot; confirm on the day.
 Figures checked 2027-01-01. Sources: Nanfang Daily, 2026-11-27; China Economic Net (TSA timestamps).</p>
 <a class="cta-dark" href="/en/inquiry/">Send your RFQ →</a></section>
 </div></main>
 <footer><div class="wrap">
-<p>Public reference compilation; not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
-<p>Information updated: 2027-01-01 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
-<p class="credits">Image credits: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic (publicly available photographs, illustrative only).</p>
+<p>Not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
+<p>Dafen Oil Painting · online since 2003 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
+<p class="credits">Selected image sources: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic.</p>
 </div></footer>
 
 <script>
@@ -264,6 +301,30 @@ Figures checked 2027-01-01. Sources: Nanfang Daily, 2026-11-27; China Economic N
       })
       .catch(function(){msg.className='err';msg.textContent=en?'Could not send. Please retry.':'发送未成功，请重试。'});
   });
+})();
+</script>
+
+
+<script>
+(function(){
+  var box=document.getElementById('cat-filter'),grid=document.getElementById('cat-grid'),cnt=document.getElementById('cat-count');
+  if(!box||!grid) return;
+  var state={topic:'all',space:'all'},cards=[].slice.call(grid.querySelectorAll('.cat-card'));
+  function apply(){
+    var n=0;
+    cards.forEach(function(c){
+      var ok=(state.topic==='all'||c.dataset.topic===state.topic)&&(state.space==='all'||c.dataset.space===state.space);
+      c.style.display=ok?'':'none'; if(ok) n++;
+    });
+    cnt.textContent=String(n)+' / '+String(cards.length);
+  }
+  box.addEventListener('click',function(e){
+    var b=e.target.closest('.fbtn'); if(!b) return;
+    var g=b.dataset.group; state[g]=b.dataset.value;
+    [].slice.call(box.querySelectorAll('.fbtn[data-group="'+g+'"]')).forEach(function(x){x.classList.toggle('on',x===b)});
+    apply();
+  });
+  apply();
 })();
 </script>
 

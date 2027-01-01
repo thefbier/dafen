@@ -6,7 +6,8 @@
 
 // 生产环境注入 CF_EMAIL_TOKEN（加密 Secret）后，邮件通道为首选
 const CF_ACCOUNT_ID = '3989810367253b6d5373b6e80c21f0d8';
-const NOTIFY_TO = 'oilpaintings@qq.com';
+const NOTIFY_TO = 'art@dafen.cn';
+const NOTIFY_FALLBACK = 'oilpaintings@qq.com';
 
 function text(v, n) {
   return String(v || '').trim().slice(0, n);
@@ -42,24 +43,21 @@ export async function onRequestPost({ request, env }) {
     try {
       // Cloudflare REST API 的 from 字段要求纯 ASCII（RFC 5322），中文显示名会报 10001
       const from = text(env.MAIL_FROM, 160) || 'Dafen Oil Painting <noreply@cob-led-odm.com>';
-      const r = await fetch(
-        'https://api.cloudflare.com/client/v4/accounts/' + CF_ACCOUNT_ID + '/email/sending/send',
-        {
-          method: 'POST',
-          headers: {
-            Authorization: 'Bearer ' + token,
-            'Content-Type': 'application/json',
-          },
-          body: JSON.stringify({
-            from,
-            to: NOTIFY_TO,
-            reply_to: email,
-            subject,
-            text: lines.join('\n\n'),
-          }),
-        }
-      );
-      if (r.ok) return Response.json({ ok: true, channel: 'email' });
+      const payload = { from, reply_to: email, subject, text: lines.join('\n\n') };
+      for (const to of [NOTIFY_TO, NOTIFY_FALLBACK]) {
+        const r = await fetch(
+          'https://api.cloudflare.com/client/v4/accounts/' + CF_ACCOUNT_ID + '/email/sending/send',
+          {
+            method: 'POST',
+            headers: {
+              Authorization: 'Bearer ' + token,
+              'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({ ...payload, to }),
+          }
+        );
+        if (r.ok) return Response.json({ ok: true, channel: 'email', to });
+      }
     } catch {
       // 令牌失效或发信域未就绪时落到 Server酱兜底
     }

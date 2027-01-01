@@ -222,7 +222,32 @@ button[type="submit"]:hover{background:var(--accent-dark)}
 footer{border-top:1px solid #36322e;background:#161412;color:#a9a094;padding:42px 0 34px;font-size:12px;line-height:1.85}
 footer p{margin:6px 0}
 footer a{color:#b9b0a4}
-footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
+.tl-more{margin-top:22px;font-size:13.5px}
+.tl-more a{color:var(--accent);text-decoration:none;font-weight:600}
+.year-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.year-card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:22px 20px;border-radius:2px;transition:border-color .2s}
+.year-card:hover{border-color:var(--accent)}
+.year-card b{display:block;font:700 30px Georgia,serif;color:var(--accent);line-height:1.1;margin-bottom:8px}
+.year-card span{display:block;font-size:12.5px;color:var(--muted)}
+.year-list{margin:0;padding:0;list-style:none}
+.year-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.year-list li a{text-decoration:none;color:var(--ink);font-weight:600}
+.year-list li a:hover{color:var(--accent)}
+.year-list li em{font-style:normal;color:var(--muted);font-size:12px;margin-right:10px}
+.museum-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--deep);color:#f5f0e7;margin:24px 0}
+.museum-facts div{padding:22px 20px;border-right:1px solid #36322e}
+.museum-facts div:last-child{border-right:0}
+.museum-facts small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c9a48e;margin-bottom:8px}
+.museum-facts b{display:block;font-size:16px;font-weight:600;line-height:1.5}
+.faq{margin-top:18px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:'＋';float:right;color:var(--accent)}
+.faq details[open] summary:after{content:'－'}
+.faq p{margin:10px 0 2px;color:var(--muted);font-size:14px}
+@media(max-width:980px){.year-grid,.museum-facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.year-grid,.museum-facts{grid-template-columns:1fr}.museum-facts div{border-right:0;border-bottom:1px solid #36322e}}
 
 .cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
 .fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
@@ -247,7 +272,21 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 .cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
 .cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
 .cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta a{text-decoration:none;color:inherit}
 .cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+.cat-photo{display:block;text-decoration:none}
+.cat-pager{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cat-pager a{text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--muted);padding:6px 14px;border-radius:2px;font-size:13px}
+.cat-pager a.on,.cat-pager a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.detail-photo{max-width:720px;margin:0 auto 22px}
+.detail-photo img{width:100%;display:block;border:1px solid var(--line)}
+.detail-facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:24px;font-size:13px;color:var(--muted)}
+.detail-facts span:first-child{font:600 13px Georgia,serif;color:var(--accent);letter-spacing:.08em}
+.brief-thumb{width:64px;height:48px;object-fit:cover;display:block;border:1px solid var(--line)}
+.brief-cell{display:flex;gap:12px;align-items:center}
+.brief-cell a{text-decoration:none;color:inherit}
+.brief-view{display:block;margin-top:4px;font-size:11.5px}
+.brief-view a{color:var(--accent)}
 @media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
 
@@ -293,7 +332,7 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <text x="22" y="19" text-anchor="middle" fill="#fffdf9" font-family="Noto Serif SC,Songti SC,serif" font-size="12" font-weight="700">大芬</text>
 <text x="22" y="32" text-anchor="middle" fill="#fffdf9" font-family="Georgia,serif" font-size="9.5" letter-spacing="0.5">2003</text>
 </svg><span class="brand-txt">大芬油画网<small>始于 2003 · dafen.cn</small></span></a><a class="brief-badge" id="brief-badge" href="/inquiry/">选样清单 <b>0</b></a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/" class="on">首页</a><a href="/catalog/">作品图录</a><a href="/gongying/">工艺与规格</a><a href="/guide/">买画常识</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/" class="on">首页</a><a href="/catalog/">作品图录</a><a href="/museum/">大芬美术馆</a><a href="/gongying/">工艺与规格</a><a href="/guide/">买画常识</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/studio-hero.webp')" aria-label="画室中正在创作的画家与大幅画布">
 <div class="wrap"><span class="kicker">大芬油画网 · 自 2003 年 · Dafen, Shenzhen</span><h1>按规格采购油画，从场景与工艺开始</h1><p class="sub">酒店客房配画、批发备货或原创定制：先明确尺寸、笔触等级与发运条款，再谈价格。</p><ul class="pills"><li>纯手绘</li><li>印+画</li><li>原创定制</li><li>免熏蒸木箱</li></ul>
@@ -302,8 +341,8 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <div><h2>从 2003 年开始，在大芬做油画</h2>
 <p>2003 年 9 月 27 日注册 dafen.cn，同年「大芬油画网」上线；其后沿用「大芬油画网」「大芬油画交易网」，域名与站点连续在线至今，逾二十年。</p>
 <p>依托大芬 1200 余家画廊画室、2 万余名从业者与 35 亿元年产值，长期对接酒店集团、商业空间、批发零售与私人藏家的挂画与出口需求，规格统一按厘米与英寸双制式报价。</p>
-<div class="tl"><span>2003 · 域名注册与建站</span><span>20+ 年 · 连续在线</span><span>1200+ 画廊画室</span><span>cm / in 双制式</span></div>
-</div></section><section class="section"><div class="sec-head"><span class="num">01</span><h2>站点沿革与产业节点</h2></div><p class="sec-lead">从 2003 年注册域名与建站起，按公开节点看这条持续二十余年的脉络。</p><div class="tl-list"><div class="tl-item"><div class="tl-yr">2003</div><div><h3>注册 dafen.cn，大芬油画网上线</h3><p>9 月 27 日注册 dafen.cn，同年「大芬油画网」上线。</p><div class="tl-src">CNNIC WHOIS 与站内沿革</div></div></div><div class="tl-item"><div class="tl-yr">2003 年起</div><div><h3>名称沿用：大芬油画网 / 大芬油画交易网</h3><p>其后先后沿用「大芬油画网」「大芬油画交易网」，现恢复建站原名「大芬油画网」，域名与站点连续在线逾二十年。</p><div class="tl-src">站内沿革</div></div></div><div class="tl-item"><div class="tl-yr">2013</div><div><h3>大芬推行作品版权登记与 TSA 可信时间戳</h3><p>大芬美术产业协会自 2013 年起协助会员办理作品版权登记并推行 TSA 可信时间戳，为原创与复制品的凭证核验提供路径。</p><div class="tl-src">人民网 / 中国经济网相关报道</div></div></div><div class="tl-item"><div class="tl-yr">2026</div><div><h3>离境退税、外卡受理与 AI 版权合规培训</h3><p>大芬油画村出现首家离境退税商店，10 家商户布设外卡 POS；龙岗区司法局联合布吉街道开展「AI+艺术」法治助企培训，聚焦版权登记与商用规范。</p><div class="tl-src">南方日报 2026-11-27；龙岗政府在线</div></div></div><div class="tl-item"><div class="tl-yr">至今</div><div><h3>按厘米与英寸双制式对接国内外采购</h3><p>依托 1200 余家画廊画室与两万余名美术从业者，按酒店工程、批发备货与原创定制分别列明工艺、规格、打包与发运条款。</p><div class="tl-src">龙岗政府在线 2026-11；南方日报 2026-11-27</div></div></div></div></section>
+<div class="tl"><span>2003 · 域名注册与建站</span><span>20+ 年 · 连续在线</span><span>1200+ 画廊画室</span><span>60×90 cm = 24×36 in</span></div>
+</div></section><section class="section"><div class="sec-head"><span class="num">01</span><h2>从进村挑画，到按规格下单</h2></div><p class="sec-lead">二十多年前买画要带张照片挨家进画室；现在可以先挑画面、定尺寸与笔触，再谈交期。变的是下单的第一步，没变的是这批画要挂上哪面墙。</p><div class="tl-list"><div class="tl-item"><div class="tl-yr">2003</div><div><h3>带一张照片进村，一间间画室量尺寸</h3><p>9 月 27 日注册 dafen.cn，同年「大芬油画网」上线。那会儿买画靠熟人带路：揣着照片或画册进村，看样品、量墙宽、谈笔触，把这套问法搬到网上，就是大芬油画网最初的用处。</p><div class="tl-src">CNNIC WHOIS · 站内沿革</div><div class="tl-more"><a href="/news/2003/">看这一年 →</a></div></div></div><div class="tl-item"><div class="tl-yr">2013</div><div><h3>「这幅是谁画的」，开始有据可查</h3><p>大芬美术产业协会自 2013 年起协助会员办理作品版权登记并推行 TSA 可信时间戳。原创与复制品之间，第一次有了能拿给采购方看的凭证路径。</p><div class="tl-src">人民网 / 中国经济网相关报道</div><div class="tl-more"><a href="/news/2013/">看这一年 →</a></div></div></div><div class="tl-item"><div class="tl-yr">2018</div><div><h3>村子有了美术馆，也开始办国际双年展</h3><p>首届深圳大芬国际油画双年展于 2018 年创办，由中国美协与深圳市文联主办、大芬美术馆承办。来大芬看画的人，除了进画室，还多了一处先看当年作品与学术方向的去处。</p><div class="tl-src">中国美协 / 深圳市文联双年展前言 2026-11-10</div><div class="tl-more"><a href="/museum/">看这一年 →</a></div></div></div><div class="tl-item"><div class="tl-yr">2026</div><div><h3>海外客人可以现场刷卡、办退税</h3><p>大芬油画村出现首家离境退税商店，10 家商户布设外卡 POS；同期开展「AI+艺术」法治助企培训，把底图授权与商用边界摆到台面上。</p><div class="tl-src">南方日报 2026-11-27 · 龙岗政府在线</div><div class="tl-more"><a href="/news/2026/">看这一年 →</a></div></div></div><div class="tl-item"><div class="tl-yr">今天</div><div><h3>深圳报「60×90」，汉堡报「24×36」</h3><p>同一幅画进两种单子：酒店客房端景和住宅主墙要的不是同一套尺寸与绷框。把宽高、是否含框、笔触等级与木箱一次写清，才不会量错墙、装错箱。</p><div class="tl-more"><a href="/guide/">看这一年 →</a></div></div></div></div></section>
 <section class="section"><div class="sec-head"><span class="num">02</span><h2>按项目场景开始</h2></div>
 <div class="scenes"><div class="scene"><a class="scene-link" href="/catalog/?space=hotel" aria-label="酒店与空间工程"><img src="/assets/scene-hotel.webp" alt="酒店与空间工程" loading="lazy"></a><div class="sc-body"><span class="sc-tag">按项目场景</span><h3>酒店与空间工程</h3><p>50×70 / 60×90 cm（20×28 / 24×36 in）同规格配画：笔触等级、批次色差、统一绷框与免熏蒸木箱发运。</p><a class="sc-link" href="/catalog/?space=hotel">看酒店场景图录 →</a><button type="button" class="pick-btn" data-brief-add data-cm="50×70" data-in="20×28" data-label="酒店客房配画" data-process="hand" data-scene="hotel" data-pick-text="＋ 按此场景加入询价">＋ 按此场景加入询价</button></div></div><div class="scene"><a class="scene-link" href="/catalog/?space=residential" aria-label="住宅与零售备货"><img src="/assets/scene-home.webp" alt="住宅与零售备货" loading="lazy"></a><div class="sc-body"><span class="sc-tag">按项目场景</span><h3>住宅与零售备货</h3><p>按墙面比例与尺寸段选样，区分行画、印+画与纯手绘，避免拿错货。</p><a class="sc-link" href="/catalog/?space=residential">看住宅场景图录 →</a><button type="button" class="pick-btn" data-brief-add data-cm="60×80" data-in="24×32" data-label="住宅与零售备货" data-process="hand" data-scene="residential" data-pick-text="＋ 按此场景加入询价">＋ 按此场景加入询价</button></div></div><div class="scene"><a class="scene-link" href="/guide/" aria-label="原创与装裱定制"><img src="/assets/scene-classic.webp" alt="原创与装裱定制" loading="lazy"></a><div class="sc-body"><span class="sc-tag">按项目场景</span><h3>原创与装裱定制</h3><p>独立构图或按照片手绘，确认作者签名、凭证、框材与修改轮次；先看挂墙比例与尺寸口径。</p><a class="sc-link" href="/guide/">看买画常识 →</a><button type="button" class="pick-btn" data-brief-add data-cm="40×50" data-in="16×20" data-label="原创与装裱定制" data-process="hand" data-scene="original" data-pick-text="＋ 按此场景加入询价">＋ 按此场景加入询价</button></div></div></div>
 <p style="margin-top:22px">按题材、挂墙效果与常用尺寸看图选样，见 <a href="/catalog/">作品与场景参考图录</a>；挂墙比例与尺寸口径见 <a href="/guide/">买画常识</a>。</p></section>
@@ -322,7 +361,6 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <footer><div class="wrap">
 <p>与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告与订单约定为准。</p>
 <p>© 2003–2027 大芬油画网 · 内容更新 2027-01-01 · dafen.cn · <a href="/news/">产业动态</a> · <a href="/inquiry/">提交需求</a></p>
-<p class="credits">部分图片来源：KUADROS、Pexels、Wikimedia Commons、Evendo、Paunkovic。</p>
 </div></footer>
 
 <script>

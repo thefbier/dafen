@@ -222,7 +222,32 @@ button[type="submit"]:hover{background:var(--accent-dark)}
 footer{border-top:1px solid #36322e;background:#161412;color:#a9a094;padding:42px 0 34px;font-size:12px;line-height:1.85}
 footer p{margin:6px 0}
 footer a{color:#b9b0a4}
-footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
+.tl-more{margin-top:22px;font-size:13.5px}
+.tl-more a{color:var(--accent);text-decoration:none;font-weight:600}
+.year-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.year-card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:22px 20px;border-radius:2px;transition:border-color .2s}
+.year-card:hover{border-color:var(--accent)}
+.year-card b{display:block;font:700 30px Georgia,serif;color:var(--accent);line-height:1.1;margin-bottom:8px}
+.year-card span{display:block;font-size:12.5px;color:var(--muted)}
+.year-list{margin:0;padding:0;list-style:none}
+.year-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.year-list li a{text-decoration:none;color:var(--ink);font-weight:600}
+.year-list li a:hover{color:var(--accent)}
+.year-list li em{font-style:normal;color:var(--muted);font-size:12px;margin-right:10px}
+.museum-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--deep);color:#f5f0e7;margin:24px 0}
+.museum-facts div{padding:22px 20px;border-right:1px solid #36322e}
+.museum-facts div:last-child{border-right:0}
+.museum-facts small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c9a48e;margin-bottom:8px}
+.museum-facts b{display:block;font-size:16px;font-weight:600;line-height:1.5}
+.faq{margin-top:18px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:'＋';float:right;color:var(--accent)}
+.faq details[open] summary:after{content:'－'}
+.faq p{margin:10px 0 2px;color:var(--muted);font-size:14px}
+@media(max-width:980px){.year-grid,.museum-facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.year-grid,.museum-facts{grid-template-columns:1fr}.museum-facts div{border-right:0;border-bottom:1px solid #36322e}}
 
 .cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
 .fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
@@ -247,7 +272,21 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 .cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
 .cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
 .cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta a{text-decoration:none;color:inherit}
 .cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+.cat-photo{display:block;text-decoration:none}
+.cat-pager{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cat-pager a{text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--muted);padding:6px 14px;border-radius:2px;font-size:13px}
+.cat-pager a.on,.cat-pager a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.detail-photo{max-width:720px;margin:0 auto 22px}
+.detail-photo img{width:100%;display:block;border:1px solid var(--line)}
+.detail-facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:24px;font-size:13px;color:var(--muted)}
+.detail-facts span:first-child{font:600 13px Georgia,serif;color:var(--accent);letter-spacing:.08em}
+.brief-thumb{width:64px;height:48px;object-fit:cover;display:block;border:1px solid var(--line)}
+.brief-cell{display:flex;gap:12px;align-items:center}
+.brief-cell a{text-decoration:none;color:inherit}
+.brief-view{display:block;margin-top:4px;font-size:11.5px}
+.brief-view a{color:var(--accent)}
 @media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
 
@@ -293,7 +332,7 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <text x="22" y="19" text-anchor="middle" fill="#fffdf9" font-family="Noto Serif SC,Songti SC,serif" font-size="12" font-weight="700">大芬</text>
 <text x="22" y="32" text-anchor="middle" fill="#fffdf9" font-family="Georgia,serif" font-size="9.5" letter-spacing="0.5">2003</text>
 </svg><span class="brand-txt">大芬油画网<small>始于 2003 · dafen.cn</small></span></a><a class="brief-badge" id="brief-badge" href="/inquiry/">选样清单 <b>0</b></a><div class="lang-switch"><a href="/" class="on">中文</a><a href="/en/">EN</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/catalog/">作品图录</a><a href="/gongying/">工艺与规格</a><a href="/guide/">买画常识</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/">首页</a><a href="/catalog/">作品图录</a><a href="/museum/">大芬美术馆</a><a href="/gongying/">工艺与规格</a><a href="/guide/">买画常识</a><a href="/chukou/">出口与发运</a><a href="/shibie/">买前识别</a><a href="/news/">产业动态</a><a href="/inquiry/" class="nav-cta">提交采购需求</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/scene-hotel.webp')" aria-label="酒店与商业空间中的大幅油画">
 <div class="wrap"><span class="kicker">大芬油画网 · 产业动态</span><h1>大芬开展「AI+艺术」法治助企培训，聚焦版权登记与商用规范</h1><p class="sub">龙岗区司法局联合布吉街道在大芬美术馆举办专题活动，邀请执业律师就 AI 绘画版权、二次创作侵权、AI 原创作品确权与版权登记进行讲解。涉及底图来源与复制授权的采购订单，可据此提前明确书面授权条款。</p>
@@ -301,7 +340,6 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <footer><div class="wrap">
 <p>与大芬油画村管理方、大芬美术馆及各画廊无隶属关系；开放时间、退税政策与价格以现场及官方当日公告与订单约定为准。</p>
 <p>© 2003–2027 大芬油画网 · 内容更新 2027-01-01 · dafen.cn · <a href="/news/">产业动态</a> · <a href="/inquiry/">提交需求</a></p>
-<p class="credits">部分图片来源：KUADROS、Pexels、Wikimedia Commons、Evendo、Paunkovic。</p>
 </div></footer>
 
 <script>

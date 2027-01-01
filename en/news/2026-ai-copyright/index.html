@@ -222,7 +222,32 @@ button[type="submit"]:hover{background:var(--accent-dark)}
 footer{border-top:1px solid #36322e;background:#161412;color:#a9a094;padding:42px 0 34px;font-size:12px;line-height:1.85}
 footer p{margin:6px 0}
 footer a{color:#b9b0a4}
-footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;border-top:1px solid #2b2824}
+.tl-more{margin-top:22px;font-size:13.5px}
+.tl-more a{color:var(--accent);text-decoration:none;font-weight:600}
+.year-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0}
+.year-card{display:block;text-decoration:none;background:var(--card);border:1px solid var(--line);padding:22px 20px;border-radius:2px;transition:border-color .2s}
+.year-card:hover{border-color:var(--accent)}
+.year-card b{display:block;font:700 30px Georgia,serif;color:var(--accent);line-height:1.1;margin-bottom:8px}
+.year-card span{display:block;font-size:12.5px;color:var(--muted)}
+.year-list{margin:0;padding:0;list-style:none}
+.year-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}
+.year-list li a{text-decoration:none;color:var(--ink);font-weight:600}
+.year-list li a:hover{color:var(--accent)}
+.year-list li em{font-style:normal;color:var(--muted);font-size:12px;margin-right:10px}
+.museum-facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--deep);color:#f5f0e7;margin:24px 0}
+.museum-facts div{padding:22px 20px;border-right:1px solid #36322e}
+.museum-facts div:last-child{border-right:0}
+.museum-facts small{display:block;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#c9a48e;margin-bottom:8px}
+.museum-facts b{display:block;font-size:16px;font-weight:600;line-height:1.5}
+.faq{margin-top:18px}
+.faq details{border-bottom:1px solid var(--line);padding:14px 0}
+.faq summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:'＋';float:right;color:var(--accent)}
+.faq details[open] summary:after{content:'－'}
+.faq p{margin:10px 0 2px;color:var(--muted);font-size:14px}
+@media(max-width:980px){.year-grid,.museum-facts{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.year-grid,.museum-facts{grid-template-columns:1fr}.museum-facts div{border-right:0;border-bottom:1px solid #36322e}}
 
 .cat-filter{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 26px;padding:0 0 18px;border-bottom:1px solid var(--line)}
 .fbtn{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:6px 15px;font:600 12.5px var(--sans);cursor:pointer;transition:all .18s}
@@ -247,7 +272,21 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 .cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
 .cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
 .cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta a{text-decoration:none;color:inherit}
 .cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+.cat-photo{display:block;text-decoration:none}
+.cat-pager{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cat-pager a{text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--muted);padding:6px 14px;border-radius:2px;font-size:13px}
+.cat-pager a.on,.cat-pager a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.detail-photo{max-width:720px;margin:0 auto 22px}
+.detail-photo img{width:100%;display:block;border:1px solid var(--line)}
+.detail-facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:24px;font-size:13px;color:var(--muted)}
+.detail-facts span:first-child{font:600 13px Georgia,serif;color:var(--accent);letter-spacing:.08em}
+.brief-thumb{width:64px;height:48px;object-fit:cover;display:block;border:1px solid var(--line)}
+.brief-cell{display:flex;gap:12px;align-items:center}
+.brief-cell a{text-decoration:none;color:inherit}
+.brief-view{display:block;margin-top:4px;font-size:11.5px}
+.brief-view a{color:var(--accent)}
 @media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
 
@@ -293,7 +332,7 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <text x="22" y="19" text-anchor="middle" fill="#fffdf9" font-family="Noto Serif SC,Songti SC,serif" font-size="12" font-weight="700">大芬</text>
 <text x="22" y="32" text-anchor="middle" fill="#fffdf9" font-family="Georgia,serif" font-size="9.5" letter-spacing="0.5">2003</text>
 </svg><span class="brand-txt">Dafen Oil Painting<small>Since 2003 · dafen.cn</small></span></a><a class="brief-badge" id="brief-badge" href="/en/inquiry/">Your shortlist <b>0</b></a><div class="lang-switch"><a href="/en/" class="on">EN</a><a href="/">中文</a></div></div>
-  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/catalog/">Catalogue</a><a href="/en/sourcing/">Processes & Sizes</a><a href="/en/guide/">Buying Guide</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
+  <div class="nav-strip"><div class="wrap"><nav class="nav-links"><a href="/en/">Overview</a><a href="/en/catalog/">Catalogue</a><a href="/en/museum/">Dafen Art Museum</a><a href="/en/sourcing/">Processes & Sizes</a><a href="/en/guide/">Buying Guide</a><a href="/en/export/">Shipping & Export</a><a href="/en/news/">Industry Notes</a><a href="/en/inquiry/" class="nav-cta">Send Your Brief</a></nav></div></div>
 </header>
 <section class="hero" style="background-image:url('/assets/scene-hotel.webp')" aria-label="Large oil painting installed in a hotel interior">
 <div class="wrap"><span class="kicker">Dafen Oil Painting · Industry Notes</span><h1>Dafen runs AI-and-copyright compliance sessions for art businesses</h1><p class="sub">Longgang District Justice Bureau and Buji sub-district held an AI and art compliance session at Dafen Art Museum. Lawyers covered AI-generated image copyright, derivative-work infringement, copyright registration and commercial use — relevant when specifying source-image rights in an order.</p>
@@ -301,7 +340,6 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 <footer><div class="wrap">
 <p>Not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
 <p>© 2003–2027 Dafen Oil Painting · Updated 2027-01-01 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
-<p class="credits">Selected image sources: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic.</p>
 </div></footer>
 
 <script>

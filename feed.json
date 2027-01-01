@@ -90,6 +90,86 @@
       "source": "龙岗政府在线《龙岗区推出「画说法治·芬响平安」普法品牌，以「AI+艺术」探索法治护航文创产业新路径》",
       "source_date": "2026 年",
       "verified": "2027-01-01"
+    },
+    {
+      "id": "2025-12-museum-shows",
+      "slug": "2025-12-museum-shows",
+      "date": "2025-12-31",
+      "date_label": "2025 年 12 月",
+      "year": "2025",
+      "standalone": true,
+      "tag_zh": "美术馆展览",
+      "tag_en": "Museum Exhibitions",
+      "title_zh": "大芬美术馆三展并行：文艺两新联展、当代艺术 IP 展与典藏版画展",
+      "summary_zh": "「向美而行——文艺两新基地美术作品联展」（2025-12-16 至 2026-03-22，二楼 3–8 号展厅）、「画布上的新代码——大芬当代艺术 IP 展」（2025-12-09 至 2026-03-08，二楼 2 号展厅）与一楼常设展厅「流动的秩序——大芬美术馆典藏版画精品展」同期开放；美术馆免费开放、免预约。",
+      "body_zh": [
+        "2025 年末，大芬美术馆二楼同时呈现「向美而行——文艺两新基地美术作品联展」（2025-12-16 至 2026-03-22，3–8 号展厅）与「画布上的新代码——大芬当代艺术 IP 展」（2025-12-09 至 2026-03-08，2 号展厅）；一楼常设展厅展出「流动的秩序——大芬美术馆典藏版画精品展」。",
+        "美术馆开放时间为 9:30–17:30（17:00 停止入场），逢周一闭馆、法定节假日除外，免费开放免预约。来大芬选画时，可先看展确定题材与色调，再进村比对画室工艺。"
+      ],
+      "title_en": "Three exhibitions at Dafen Art Museum in late 2025",
+      "summary_en": "\"Marching Toward Beauty\" (16 Dec 2025 – 22 Mar 2026, Halls 3–8), \"New Code on Canvas\" (9 Dec 2025 – 8 Mar 2026, Hall 2) and the permanent printmaking collection show \"Flux and Order\" ran concurrently. Admission is free with no reservation required.",
+      "body_en": [
+        "In late 2025 Dafen Art Museum ran three shows at once: \"Marching Toward Beauty – Joint Exhibition of Fine Art Works from New Literature and Art Bases\" (16 Dec 2025 – 22 Mar 2026, Halls 3–8, 2nd floor), \"New Code on Canvas – Dafen Contemporary Art IP Exhibition\" (9 Dec 2025 – 8 Mar 2026, Hall 2), and \"Flux and Order – Masterworks of Printmaking from Dafen Art Museum Collection\" in the first-floor permanent hall.",
+        "Opening hours are 9:30–17:30 (last entry 17:00), closed Mondays except public holidays; admission is free and no reservation is needed."
+      ],
+      "source": "大芬美术馆公告 2025-12-31",
+      "source_date": "2025-12-31"
+    },
+    {
+      "id": "2018-biennale-founded",
+      "slug": "2018-biennale-founded",
+      "date": "2018",
+      "date_label": "2018 年",
+      "year": "2018",
+      "standalone": true,
+      "tag_zh": "展览与交流",
+      "tag_en": "Exhibitions",
+      "title_zh": "首届深圳大芬国际油画双年展创办，至 2026 年已举办五届",
+      "summary_zh": "深圳大芬国际油画双年展自 2018 年创办，由中国美术家协会、深圳市文学艺术界联合会主办，中国文联美术艺术中心与大芬美术馆承办，逐步成为面向全球征稿、以油画为媒介的国际交流平台。",
+      "body_zh": [
+        "深圳大芬国际油画双年展自 2018 年创办，由中国美术家协会与深圳市文学艺术界联合会共同主办，中国文联美术艺术中心与深圳市龙岗区大芬美术馆承办，深圳市美术家协会、龙岗区文联协办。",
+        "按第五届双年展前言披露，展览已连续举办五届，面向全球征稿并配套学术沙龙与公共美育活动，成为大芬从油画生产交易基地走向国际艺术交流平台的标志性活动。"
+      ],
+      "title_en": "Dafen International Oil Painting Biennale founded in 2018",
+      "summary_en": "Launched in 2018 and presented by the China Artists Association and Shenzhen Federation of Literary and Art Circles with Dafen Art Museum as organiser, the biennale has grown into an international oil-painting platform with five editions by 2026.",
+      "body_en": [
+        "The Shenzhen Dafen International Oil Painting Biennale was founded in 2018, jointly presented by the China Artists Association and the Shenzhen Federation of Literary and Art Circles, and organised by the Fine Arts Center of the China Federation of Literary and Art Circles and Dafen Art Museum, Longgang District.",
+        "According to the preface of the fifth edition, five editions have been held to date, with international open calls, academic salons and public art education, marking Dafen's shift from a production and trading base toward an international art exchange platform."
+      ],
+      "source": "中国美术家协会 / 深圳市文联 第五届双年展前言 2026-11-10",
+      "source_date": "2026-11-10"
+    },
+    {
+      "id": "2013-copyright-tsa",
+      "slug": "2013-copyright-tsa",
+      "date": "2013",
+      "date_label": "2013 年",
+      "year": "2013",
+      "standalone": false,
+      "tag_zh": "版权与合规",
+      "tag_en": "Rights & Compliance",
+      "title_zh": "大芬推行作品版权登记与 TSA 可信时间戳",
+      "summary_zh": "大芬美术产业协会自 2013 年起协助会员办理作品版权登记并推行 TSA 可信时间戳，为原创与复制品的凭证核验提供路径。",
+      "title_en": "Copyright registration and TSA trusted timestamps introduced in Dafen",
+      "summary_en": "From 2013 the Dafen Art Industry Association helped members register artwork copyrights and apply TSA trusted timestamps, giving buyers a documented route for provenance checks.",
+      "source": "人民网 / 中国经济网相关报道",
+      "source_date": "2013 年"
+    },
+    {
+      "id": "2003-domain-launch",
+      "slug": "2003-domain-launch",
+      "date": "2003-09-27",
+      "date_label": "2003 年 9 月 27 日",
+      "year": "2003",
+      "standalone": false,
+      "tag_zh": "站点沿革",
+      "tag_en": "Site History",
+      "title_zh": "dafen.cn 注册，「大芬油画网」同年上线",
+      "summary_zh": "2003 年 9 月 27 日注册 dafen.cn，同年「大芬油画网」上线；其后沿用「大芬油画网」「大芬油画交易网」，现恢复建站原名，域名与站点连续在线逾二十年。",
+      "title_en": "dafen.cn registered; Dafen Oil Painting goes online",
+      "summary_en": "dafen.cn was registered on 27 September 2003 and Dafen Oil Painting launched the same year, later also using the name Dafen Oil Painting Trading before returning to its original title. Domain and site have stayed online for over twenty years.",
+      "source": "CNNIC WHOIS · 站内沿革",
+      "source_date": "2003-09-27"
     }
   ]
 }

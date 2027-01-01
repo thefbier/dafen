@@ -68,14 +68,21 @@
     } else {
       var head = '<div class="brief-head"><b>' + (en ? 'Selected references' : '已选参考与规格') +
         '</b><span>' + (en ? a.length + ' item(s) · edit quantity below' : '共 ' + a.length + ' 项 · 可改幅数与删除') + '</span></div>' +
-        '<table class="brief-table"><thead><tr><th>' + (en ? 'Ref / specification' : '图录 / 规格') +
+        '<table class="brief-table"><thead><tr><th>' + (en ? 'Picture / specification' : '画面 / 规格') +
         '</th><th>' + (en ? 'Size' : '尺寸') + '</th><th>' + (en ? 'Process' : '工艺') +
         '</th><th>' + (en ? 'Qty' : '幅数') + '</th><th></th></tr></thead><tbody>';
       var body = a.map(function (x, i) {
         var k = keyOf(x);
         var sizes = [x.cm ? x.cm + ' cm' : '', x.in ? x.in + ' in' : ''].filter(Boolean).join(' / ');
+        var thumb = x.img
+          ? '<a href="' + (x.url || cataloguePath) + '" target="_blank" rel="noopener"><img class="brief-thumb" src="/assets/cat/' + encodeURIComponent(x.img) + '" alt="' + titleOf(x).replace(/"/g, '&quot;') + '"></a>'
+          : '';
+        var name = x.id ? '<span class="cid">' + x.id + '</span> ' : '';
+        if (x.url && x.id) name = '<a href="' + x.url + '" target="_blank" rel="noopener">' + x.id + '</a> ';
         return '<tr data-key="' + k.replace(/"/g, '&quot;') + '">' +
-          '<td><b>' + (x.id ? '<span class="cid">' + x.id + '</span> ' : '') + titleOf(x) + '</b></td>' +
+          '<td><div class="brief-cell">' + thumb + '<div><b>' + name + titleOf(x) + '</b>' +
+          (x.img ? '<span class="brief-view"><a href="' + (x.url || cataloguePath) + '" target="_blank" rel="noopener">' + (en ? 'View picture →' : '看画面 →') + '</a></span>' : '') +
+          '</div></div></td>' +
           '<td>' + (sizes || '—') + '</td>' +
           '<td>' + processLabel(x.process) + '</td>' +
           '<td><input type="number" min="1" max="9999" class="qty" data-idx="' + i + '" value="' + (x.qty || 1) + '"></td>' +
@@ -97,7 +104,9 @@
     var item = {
       id: raw.id || '', zh: raw.zh || raw.label || '', en: raw.en || raw.label || '',
       cm: raw.cm || '', in: raw.in || '', label: raw.label || raw.zh || raw.en || '',
-      process: raw.process || 'hand', scene: raw.scene || '', qty: 1
+      process: raw.process || 'hand', scene: raw.scene || '',
+      img: /^[A-Za-z0-9._-]+\.webp$/.test(raw.img || '') ? raw.img : '',
+      url: raw.url || '', qty: 1
     };
     var k = keyOf(item), a = load(), found = false;
     for (var i = 0; i < a.length; i++) {
@@ -115,7 +124,8 @@
       add({
         id: b.dataset.id || '', zh: b.dataset.zh || '', en: b.dataset.en || '',
         cm: b.dataset.cm || '', in: b.dataset.in || '', label: b.dataset.label || '',
-        process: b.dataset.process || 'hand', scene: b.dataset.scene || ''
+        process: b.dataset.process || 'hand', scene: b.dataset.scene || '',
+        img: b.dataset.img || '', url: b.dataset.url || ''
       });
       return;
     }
@@ -147,7 +157,8 @@
       var a = load();
       data.items = a.map(function (x) {
         return { id: x.id, title: titleOf(x), cm: x.cm, in: x.in,
-                 process: processLabel(x.process), qty: Number(x.qty || 1) };
+                 process: processLabel(x.process), qty: Number(x.qty || 1),
+                 img: x.img || '', url: x.url || '' };
       });
       if (a.length) {
         data.spec = a.map(function (x) {

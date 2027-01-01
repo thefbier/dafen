@@ -19,11 +19,23 @@ def _esc(s):
 def _pick(attrs, zh, en):
     return ('<button type="button" class="pick-btn" data-brief-add '
             'data-id="%s" data-zh="%s" data-en="%s" data-cm="%s" data-in="%s" '
-            'data-process="%s" data-scene="%s" data-label="%s" data-pick-text="%s">%s</button>' % (
+            'data-process="%s" data-scene="%s" data-label="%s" data-img="%s" '
+            'data-url="%s" data-pick-text="%s">%s</button>' % (
                 _esc(attrs.get('id', '')), _esc(attrs.get('zh', '')), _esc(attrs.get('en', '')),
                 _esc(attrs.get('cm', '')), _esc(attrs.get('in', '')),
                 _esc(attrs.get('process', 'hand')), _esc(attrs.get('space', '')),
-                _esc(attrs.get('label', '')), _esc(zh if zh else en), _esc(zh if zh else en)))
+                _esc(attrs.get('label', '')), _esc(attrs.get('img', '')),
+                _esc(attrs.get('url', '')), _esc(zh if zh else en), _esc(zh if zh else en)))
+
+
+DETAIL_SIZES = [
+    ('30×40', '12×16'), ('40×50', '16×20'), ('50×70', '20×28'),
+    ('60×90', '24×36'), ('80×120', '32×48'), ('90×120', '36×48'),
+]
+
+PROCESS_KEYS = [('hand', '纯手绘', 'Hand-painted'),
+                ('print_hand', '印+画', 'Print + hand'),
+                ('original', '原创定制', 'Original commission')]
 
 
 # 1 in = 2.54 cm；下列为行业常用规格与近似对应
@@ -158,7 +170,12 @@ def standard_sizes(lang, start=1):
 """ % (n1, in_rows, n2, cm_rows, n3, batch_rows)
 
 
-def catalog_section(lang):
+def catalog_url(lang, page=1):
+    base = '/en/catalog/' if lang == 'en' else '/catalog/'
+    return base if page <= 1 else base + 'p%d/' % page
+
+
+def catalog_section(lang, page=1, per_page=20):
     zh = lang != 'en'
     topic_labels = (
         [('all', '全部'), ('landscape', '风景'), ('floral', '花卉静物'),
@@ -178,36 +195,101 @@ def catalog_section(lang):
     for key, label in space_labels:
         filters.append('<button type="button" class="fbtn%s" data-group="space" data-value="%s">%s</button>' % (
             ' on' if key == 'all' else '', key, _esc(label)))
+    total = len(CATALOG)
+    pages = max(1, (total + per_page - 1) // per_page)
+    page = max(1, min(page, pages))
+    chunk = CATALOG[(page - 1) * per_page:page * per_page]
     cards = []
-    for it in CATALOG:
+    for it in chunk:
         title = it['zh'] if zh else it['en']
         process = ({'hand': '纯手绘', 'print_hand': '印+画', 'original': '原创'}
                    if zh else {'hand': 'Hand-painted', 'print_hand': 'Print + hand', 'original': 'Original'})[it['process']]
+        detail = ('/en/catalog/%s/' if not zh else '/catalog/%s/') % it['id'].lower()
         cards.append(
             '<article class="cat-card" data-topic="%s" data-space="%s" data-process="%s">'
-            '<div class="cat-img"><img src="/assets/cat/%s" alt="%s" loading="lazy">'
-            '<div class="cat-over"><span>%s</span><b>%s cm</b><em>%s in</em></div>'
+            '<div class="cat-img"><a class="cat-photo" href="%s" aria-label="%s"><img src="/assets/cat/%s" alt="%s" loading="lazy">'
+            '<div class="cat-over"><span>%s</span><b>%s cm</b><em>%s in</em></div></a>'
             '%s</div>'
-            '<div class="cat-meta"><span class="cid">%s</span><b>%s</b><span>%s</span></div>'
+            '<div class="cat-meta"><a class="cid" href="%s">%s</a><b><a href="%s">%s</a></b><span>%s</span></div>'
             '</article>' % (
                 it['topic'], it['space'], it['process'],
-                it['img'], _esc(title),
+                detail, _esc(title), it['img'], _esc(title),
                 _esc(process), _esc(it['cm']), _esc(it['in']),
                 _pick({'id': it['id'], 'zh': it['zh'], 'en': it['en'], 'cm': it['cm'],
-                       'in': it['in'], 'process': it['process'], 'space': it['space']},
+                       'in': it['in'], 'process': it['process'], 'space': it['space'],
+                       'img': it['img'], 'url': detail},
                       '＋ 加入询价', '＋ Add to brief'),
-                it['id'], _esc(title), _esc(process)))
-    lead = ('按题材与空间筛选，每张图录标注常用厘米与英寸规格及工艺档位；点「加入询价」可多选并带入询价清单，改好幅数一次提交。'
+                detail, it['id'], detail, _esc(title), _esc(process)))
+    pager = []
+    if pages > 1:
+        pager.append('<nav class="cat-pager">')
+        if page > 1:
+            pager.append('<a href="%s">← %s</a>' % (
+                catalog_url(lang, page - 1), '上一页' if zh else 'Previous'))
+        for n in range(1, pages + 1):
+            pager.append('<a href="%s"%s>%d</a>' % (
+                catalog_url(lang, n), ' class="on"' if n == page else '', n))
+        if page < pages:
+            pager.append('<a href="%s">%s →</a>' % (
+                catalog_url(lang, page + 1), '下一页' if zh else 'Next'))
+        pager.append('</nav>')
+    lead = ('按题材与空间筛选；点「加入询价」多选带入清单，点画面进入单幅页，可在同一画面下换尺寸与工艺。'
             if zh else
-            'Filter by subject and space. Each reference is labelled with common cm / inch sizes and process tier; add multiple pieces to your shortlist, set quantities and send one brief.')
+            'Filter by subject and space. Add multiple references to your shortlist, or open any picture to specify sizes and process tiers for the same image.')
+    return """
+<section class="section"><div class="sec-head"><span class="num">01</span><h2>%s</h2></div>
+<p class="sec-lead">%s · %d %s</p>
+<div class="cat-filter" id="cat-filter">%s<span class="cat-count" id="cat-count"></span></div>
+<div class="cat-grid" id="cat-grid">%s</div>
+%s
+</section>""" % (
+        '作品与场景参考图录' if zh else 'Reference catalogue by subject & space',
+        _esc(lead), total, '幅参考画面' if zh else 'references',
+        ''.join(filters), ''.join(cards), ''.join(pager))
+
+
+def catalog_detail_section(lang, item):
+    """单幅画面页：同一画面下的规格 × 工艺组合，可直接点选带入清单。"""
+    zh = lang != 'en'
+    title = item['zh'] if zh else item['en']
+    detail = ('/en/catalog/%s/' if not zh else '/catalog/%s/') % item['id'].lower()
+    base_proc = item['process']
+    rows = []
+    for cm, inch in DETAIL_SIZES:
+        cells = ''
+        for key, zh_lbl, en_lbl in PROCESS_KEYS:
+            cells += '<td>%s</td>' % _pick({
+                'id': item['id'], 'zh': item['zh'], 'en': item['en'],
+                'cm': cm, 'in': inch, 'process': key, 'space': item['space'],
+                'img': item['img'], 'url': detail,
+                'label': '%s · %s cm' % (title, cm),
+            }, '＋ 加入', '＋ Add')
+        rows.append('<tr><td><b>%s cm</b></td><td>%s in</td>%s</tr>' % (cm, inch, cells))
+    lead = ('同一画面可按下列常用尺寸与工艺分别下单；点击即带入询价清单，幅数在清单中修改。'
+            if zh else
+            'The same image can be ordered in any of these sizes and process tiers. Add to your shortlist and set quantities there.')
     return """
 <section class="section"><div class="sec-head"><span class="num">01</span><h2>%s</h2></div>
 <p class="sec-lead">%s</p>
-<div class="cat-filter" id="cat-filter">%s<span class="cat-count" id="cat-count"></span></div>
-<div class="cat-grid" id="cat-grid">%s</div>
+<div class="detail-photo"><img src="/assets/cat/%s" alt="%s"></div>
+<div class="detail-facts"><span>%s</span><span>%s cm / %s in</span><span>%s</span></div>
+<table><thead><tr><th>%s</th><th>%s</th><th>%s</th><th>%s</th><th>%s</th></tr></thead>
+<tbody>%s</tbody></table>
+<p class="src">%s</p>
+<a class="cta-dark" href="%s">%s →</a>
 </section>""" % (
-        '作品与场景参考图录' if zh else 'Reference catalogue by subject & space',
-        _esc(lead), ''.join(filters), ''.join(cards))
+        '画面与可选规格' if zh else 'Image & configurable sizes',
+        _esc(lead), item['img'], _esc(title),
+        item['id'], _esc(item['cm']), _esc(item['in']),
+        _esc(dict((k, z if zh else e) for k, z, e in PROCESS_KEYS)[base_proc]),
+        '尺寸（cm）' if zh else 'Size (cm)', '尺寸（in）' if zh else 'Size (in)',
+        '纯手绘' if zh else 'Hand-painted', '印+画' if zh else 'Print + hand',
+        '原创定制' if zh else 'Original',
+        ''.join(rows),
+        ('画面净尺寸；是否含外框、笔触等级与批次数量写进订单后确认。' if zh else
+         'Canvas image area; frame inclusion, brushwork grade and batch quantity are confirmed on the order.'),
+        '/inquiry/' if zh else '/en/inquiry/',
+        '提交采购需求' if zh else 'Send your brief')
 
 
 CATALOG_CSS = """
@@ -234,7 +316,21 @@ table .pick-btn:hover,table .pick-btn.picked{background:var(--accent);color:#fff
 .cat-meta{padding:12px 14px;display:flex;flex-direction:column;gap:3px}
 .cat-meta .cid{font:11px Georgia,serif;letter-spacing:.1em;color:var(--accent)}
 .cat-meta b{font-size:14px;font-weight:600;line-height:1.4}
+.cat-meta a{text-decoration:none;color:inherit}
 .cat-meta>span:last-child{font-size:12px;color:var(--muted)}
+.cat-photo{display:block;text-decoration:none}
+.cat-pager{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.cat-pager a{text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--muted);padding:6px 14px;border-radius:2px;font-size:13px}
+.cat-pager a.on,.cat-pager a:hover{background:var(--ink);color:#fff;border-color:var(--ink)}
+.detail-photo{max-width:720px;margin:0 auto 22px}
+.detail-photo img{width:100%;display:block;border:1px solid var(--line)}
+.detail-facts{display:flex;flex-wrap:wrap;gap:10px 24px;margin-bottom:24px;font-size:13px;color:var(--muted)}
+.detail-facts span:first-child{font:600 13px Georgia,serif;color:var(--accent);letter-spacing:.08em}
+.brief-thumb{width:64px;height:48px;object-fit:cover;display:block;border:1px solid var(--line)}
+.brief-cell{display:flex;gap:12px;align-items:center}
+.brief-cell a{text-decoration:none;color:inherit}
+.brief-view{display:block;margin-top:4px;font-size:11.5px}
+.brief-view a{color:var(--accent)}
 @media(max-width:980px){.cat-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:520px){.cat-grid{grid-template-columns:1fr}.cat-count{margin-left:0;width:100%}}
 """

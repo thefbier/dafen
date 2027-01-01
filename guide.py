@@ -29,7 +29,7 @@ def guide_section(lang):
             ('大堂 / 宴会厅主墙', '墙宽的 70% 以上', '100×150 / 120×180 cm', '40×60 / 48×72 in', '横幅或双拼', 'hotel'),
         ]
         rows = ''.join(
-            '<tr><td><b>%s</b></td><td>%s</td><td>%s cm</td><td>%s in</td><td>%s</td>'
+            '<tr><td><b>%s</b></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td>'
             '<td>%s</td></tr>' % (
                 _esc(a), _esc(b), _esc(c), _esc(d), _esc(e),
                 _pick({'cm': c.replace(' cm', ''), 'in': d.replace(' in', ''),

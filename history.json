@@ -1,0 +1,50 @@
+{
+  "note": "站点沿革与大芬产业公开节点。",
+  "items": [
+    {
+      "year": "2003",
+      "title_zh": "注册 dafen.cn，大芬油画网上线",
+      "title_en": "dafen.cn registered, Dafen Oil Painting goes online",
+      "desc_zh": "9 月 27 日注册 dafen.cn，同年「大芬油画网」上线。",
+      "desc_en": "dafen.cn was registered on 27 September 2003, and Dafen Oil Painting went online the same year.",
+      "src_zh": "CNNIC WHOIS 与站内沿革",
+      "src_en": "CNNIC WHOIS and site records"
+    },
+    {
+      "year": "2003 年起",
+      "title_zh": "名称沿用：大芬油画网 / 大芬油画交易网",
+      "title_en": "Names used over time: Dafen Oil Painting / Dafen Oil Painting Trading",
+      "desc_zh": "其后先后沿用「大芬油画网」「大芬油画交易网」，现恢复建站原名「大芬油画网」，域名与站点连续在线逾二十年。",
+      "desc_en": "The names \"Dafen Oil Painting\" and \"Dafen Oil Painting Trading\" were used in turn before returning to the original 2003 name. Domain and site have stayed online continuously for over twenty years.",
+      "src_zh": "站内沿革",
+      "src_en": "Site records"
+    },
+    {
+      "year": "2013",
+      "title_zh": "大芬推行作品版权登记与 TSA 可信时间戳",
+      "title_en": "Copyright registration and TSA trusted timestamps introduced in Dafen",
+      "desc_zh": "大芬美术产业协会自 2013 年起协助会员办理作品版权登记并推行 TSA 可信时间戳，为原创与复制品的凭证核验提供路径。",
+      "desc_en": "From 2013 the Dafen Art Industry Association helped members register artwork copyrights and apply TSA trusted timestamps, giving buyers a documented route for provenance checks.",
+      "src_zh": "人民网 / 中国经济网相关报道",
+      "src_en": "People's Daily Online / China Economic Net"
+    },
+    {
+      "year": "2026",
+      "title_zh": "离境退税、外卡受理与 AI 版权合规培训",
+      "title_en": "Departure tax refund, foreign-card acceptance and AI copyright compliance",
+      "desc_zh": "大芬油画村出现首家离境退税商店，10 家商户布设外卡 POS；龙岗区司法局联合布吉街道开展「AI+艺术」法治助企培训，聚焦版权登记与商用规范。",
+      "desc_en": "Dafen opened its first departure tax refund shop and ten merchants installed foreign-card POS terminals. Longgang District Justice Bureau and Buji sub-district also ran AI-and-art copyright compliance sessions.",
+      "src_zh": "南方日报 2026-11-27；龙岗政府在线",
+      "src_en": "Nanfang Daily, 2026-11-27; Longgang Government Online"
+    },
+    {
+      "year": "至今",
+      "title_zh": "按厘米与英寸双制式对接国内外采购",
+      "title_en": "Quoting in both centimetres and inches",
+      "desc_zh": "依托 1200 余家画廊画室与两万余名美术从业者，按酒店工程、批发备货与原创定制分别列明工艺、规格、打包与发运条款。",
+      "desc_en": "Drawing on 1,200+ studios and galleries and 20,000+ art workers, orders are specified by process, dimensions, crating and shipping in both cm and inches.",
+      "src_zh": "龙岗政府在线 2026-11；南方日报 2026-11-27",
+      "src_en": "Longgang Government Online, 2026-11; Nanfang Daily, 2026-11-27"
+    }
+  ]
+}

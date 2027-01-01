@@ -21,21 +21,34 @@ export async function onRequestPost({ request, env }) {
     return Response.json({ ok: false, error: 'bad_json' }, { status: 400 });
   }
   const type = text(body.type, 120);
-  const spec = text(body.spec, 400);
+  const spec = text(body.spec, 1600);
   const delivery = text(body.delivery, 200);
   const email = text(body.email, 160);
-  if (!type || !spec || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+  const items = Array.isArray(body.items) ? body.items.slice(0, 40).map(function (x) {
+    return {
+      id: text(x && x.id, 30), title: text(x && x.title, 120),
+      cm: text(x && x.cm, 30), in: text(x && x.in, 30),
+      process: text(x && x.process, 40), qty: Math.max(1, Math.min(9999, parseInt(x && x.qty, 10) || 1)),
+    };
+  }) : [];
+  if (!type || (!spec && !items.length) || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     return Response.json({ ok: false, error: 'invalid_fields' }, { status: 400 });
   }
 
   const subject = '[大芬油画网询价] ' + type;
   const lines = [
     '项目类型：' + type,
-    '尺寸、数量与工艺：' + spec,
+    '尺寸、数量与工艺：' + (spec || '见下方选样清单'),
     '交期与目的地：' + (delivery || '未填'),
     '联系邮箱：' + email,
     '来源页：' + text(request.headers.get('referer'), 200),
   ];
+  if (items.length) {
+    lines.push('选样清单：\n' + items.map(function (x, i) {
+      const size = [x.cm ? x.cm + ' cm' : '', x.in ? x.in + ' in' : ''].filter(Boolean).join(' / ');
+      return (i + 1) + '. ' + [x.id, x.title, size, x.process, x.qty + ' 幅'].filter(Boolean).join(' | ');
+    }).join('\n'));
+  }
 
   // 1) 首选：Cloudflare Email Sending（Workers Free 向已验证目标地址发信免费、无日限）
   const token = text(env.CF_EMAIL_TOKEN, 300);

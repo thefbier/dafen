@@ -3,54 +3,90 @@
   "items": [
     {
       "id": "2026-11-10-biennale",
+      "slug": "2026-11-10-biennale",
       "date": "2026-11-10",
       "tag_zh": "展览与交流",
       "tag_en": "Exhibitions",
       "title_zh": "第五届深圳大芬国际油画双年展开幕，展期至 2027-02-28",
       "summary_zh": "以「多元与共融」为主题，汇聚来自 52 个国家和地区的 147 件油画作品；85 个国家和地区 4881 位艺术家投稿。主展设于大芬美术馆二楼，一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间延伸至油画村艺术家工作室与画廊。",
+      "body_zh": [
+        "第五届深圳大芬国际油画双年展以「多元与共融」为主题，于 2026 年 11 月 10 日开幕，展期至 2027 年 2 月 28 日。本届从 85 个国家和地区 4881 位艺术家的投稿中选出 147 件油画作品，来自 52 个国家和地区。",
+        "主展设于大芬美术馆二楼；一楼同期呈现历届收藏展，三楼举办艺术沙龙，夜间活动延伸至油画村艺术家工作室与画廊。看样行程可据此把美术馆与村内画廊连在一起安排。"
+      ],
       "title_en": "5th Shenzhen Dafen International Oil Painting Biennale opens through 28 Feb 2027",
       "summary_en": "Themed \"Diversity and Integration\", the biennale shows 147 works from 52 countries and regions, selected from 4,881 submissions by artists from 85 countries and regions. The main exhibition is at Dafen Art Museum, with a collectors' show, salon and evening gallery walk across the village.",
+      "body_en": [
+        "The 5th Shenzhen Dafen International Oil Painting Biennale opened on 10 November 2026 and runs through 28 February 2027 under the theme \"Diversity and Integration\". It presents 147 oil paintings from 52 countries and regions, chosen from 4,881 submissions by artists from 85 countries and regions.",
+        "The main exhibition occupies the second floor of Dafen Art Museum, with a collectors' show on the first floor, an art salon on the third, and evening visits extending to studios and galleries across the village — useful when planning an on-site viewing itinerary."
+      ],
       "source": "龙岗政府在线《第五届深圳大芬国际油画双年展开幕》",
       "source_date": "2026-11-10",
       "verified": "2027-01-01"
     },
     {
       "id": "2026-11-27-tax-cards",
+      "slug": "2026-11-27-tax-cards",
       "date": "2026-11-27",
       "tag_zh": "采购与结算",
       "tag_en": "Buying & Payments",
       "title_zh": "大芬油画村离境退税与外卡受理落地：10 家商户布设外卡 POS",
       "summary_zh": "2026 年 8 月大芬油画村出现首家离境退税商店；截至 11 月，10 家商户布设外卡 POS，累计 5867 笔外卡结算。同口径报道提及大芬油画产业 2026 年产值 35 亿元。海外买家现场看样与结算的便利度相应提升。",
+      "body_zh": [
+        "2026 年 8 月，大芬油画村出现首家离境退税商店；截至 11 月，已有 10 家商户布设外卡 POS，累计完成 5867 笔外卡结算。同口径报道提及大芬油画产业 2026 年产值 35 亿元。",
+        "对海外采购方而言，现场看样与结算的环节更顺畅；可退商户、退税率与办理条件仍以现场「离境退税商店」标识与税务规定为准。"
+      ],
       "title_en": "Departure tax refund and foreign-card acceptance now available in Dafen",
       "summary_en": "Dafen's first departure tax refund shop opened in August 2026; by November, 10 merchants accepted foreign payment cards with 5,867 card settlements recorded. The same report put Dafen's 2026 oil painting output at RMB 3.5 billion, easing on-site sampling and payment for overseas buyers.",
+      "body_en": [
+        "Dafen's first departure tax refund shop opened in August 2026. By November, ten merchants had installed foreign-card POS terminals, recording 5,867 card settlements. The same report put Dafen's 2026 oil painting output at RMB 3.5 billion.",
+        "For overseas buyers, on-site sampling and settlement have become more straightforward. Eligible stores, refund rates and conditions still follow on-site \"departure tax refund shop\" signage and current tax rules."
+      ],
       "source": "南方日报 2026-11-27《一方画布牵世界 数字赋能助出海》",
       "source_date": "2026-11-27",
       "verified": "2026-12-30"
     },
     {
       "id": "2026-11-apec-training",
+      "slug": "2026-11-apec-training",
       "date": "2026-11",
       "date_label": "2026 年 11 月",
       "tag_zh": "产业底数",
       "tag_en": "Industry Base",
       "title_zh": "大芬社区接待能力培训：原作、复刻画作与手绘体验分开介绍",
       "summary_zh": "APEC 期间，布吉街道与大芬油画村文化发展中心组织画廊店主与美术从业者参加外语与接待礼仪培训。区大芬油画村文化发展中心在培训中介绍，大芬集聚 1200 余家画廊、两万余名美术从业者，并梳理原作、复刻画作、手绘体验的介绍逻辑。",
+      "body_zh": [
+        "APEC 期间，布吉街道与大芬油画村文化发展中心组织画廊店主与美术从业者参加外语与接待礼仪培训。区大芬油画村文化发展中心在培训中介绍，大芬集聚 1200 余家画廊、两万余名美术从业者。",
+        "培训同时梳理了原作、复刻画作与手绘体验各自的介绍逻辑。对采购方来说，下单前把工艺类别与凭证要求写清楚，与现场介绍口径保持一致更为稳妥。"
+      ],
       "title_en": "Dafen village trade training distinguishes originals, reproductions and hand-painted work",
       "summary_en": "Ahead of APEC meetings in Shenzhen, Buji sub-district and the Dafen Oil Painting Village Cultural Development Center ran language and reception training for gallery owners. The center described a base of over 1,200 galleries and 20,000 art workers, and separate wording for originals, reproductions and hand-painting sessions.",
+      "body_en": [
+        "Ahead of APEC meetings in Shenzhen, Buji sub-district and the Dafen Oil Painting Village Cultural Development Center ran language and reception training for gallery owners and art workers. The center described a production base of over 1,200 galleries and 20,000 art workers.",
+        "The sessions also separated the wording for originals, reproductions and hand-painting experiences. For buyers, stating the process tier and documentation requirements in writing keeps the order aligned with what is shown on site."
+      ],
       "source": "龙岗政府在线《画笔绘万象，礼仪迎宾朋：大芬社区全员「充电」迎接 APEC》",
       "source_date": "2026 年 11 月",
       "verified": "2027-01-01"
     },
     {
       "id": "2026-ai-copyright",
+      "slug": "2026-ai-copyright",
       "date": "2026",
       "date_label": "2026 年",
       "tag_zh": "版权与合规",
       "tag_en": "Rights & Compliance",
       "title_zh": "大芬开展「AI+艺术」法治助企培训，聚焦版权登记与商用规范",
       "summary_zh": "龙岗区司法局联合布吉街道在大芬美术馆举办专题活动，邀请执业律师就 AI 绘画版权、二次创作侵权、AI 原创作品确权与版权登记进行讲解。涉及底图来源与复制授权的采购订单，可据此提前明确书面授权条款。",
+      "body_zh": [
+        "龙岗区司法局联合布吉街道在大芬美术馆举办「AI+艺术」法治助企专题活动，邀请执业律师讲解 AI 绘画版权、二次创作侵权、AI 原创作品确权与版权登记。",
+        "涉及底图来源与复制授权的采购订单，可在排产前把授权范围、署名与凭证形式写成书面条款，减少后续争议。"
+      ],
       "title_en": "Dafen runs AI-and-copyright compliance sessions for art businesses",
       "summary_en": "Longgang District Justice Bureau and Buji sub-district held an AI and art compliance session at Dafen Art Museum. Lawyers covered AI-generated image copyright, derivative-work infringement, copyright registration and commercial use — relevant when specifying source-image rights in an order.",
+      "body_en": [
+        "Longgang District Justice Bureau and Buji sub-district held an AI-and-art compliance session at Dafen Art Museum. Practising lawyers covered AI-generated image copyright, derivative-work infringement, copyright registration for AI-assisted originals and commercial-use rules.",
+        "For orders involving source images and reproduction rights, putting the scope of authorisation, attribution and documentation in writing before production helps avoid later disputes."
+      ],
       "source": "龙岗政府在线《龙岗区推出「画说法治·芬响平安」普法品牌，以「AI+艺术」探索法治护航文创产业新路径》",
       "source_date": "2026 年",
       "verified": "2027-01-01"

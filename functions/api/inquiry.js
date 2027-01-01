@@ -4,6 +4,7 @@
 // CF_EMAIL_TOKEN 是仅含「电子邮件发送、帐户、编辑」权限的 Cloudflare API Token，
 // 只存 Cloudflare Pages 加密 Secret，绝不入库。
 
+// 生产环境注入 CF_EMAIL_TOKEN（加密 Secret）后，邮件通道为首选
 const CF_ACCOUNT_ID = '3989810367253b6d5373b6e80c21f0d8';
 const NOTIFY_TO = 'oilpaintings@qq.com';
 

@@ -39,7 +39,8 @@ export async function onRequestPost({ request, env }) {
   const token = text(env.CF_EMAIL_TOKEN, 300);
   if (token) {
     try {
-      const from = text(env.MAIL_FROM, 160) || '大芬油画网 <noreply@cob-led-odm.com>';
+      // Cloudflare REST API 的 from 字段要求纯 ASCII（RFC 5322），中文显示名会报 10001
+      const from = text(env.MAIL_FROM, 160) || 'Dafen Oil Painting <noreply@cob-led-odm.com>';
       const r = await fetch(
         'https://api.cloudflare.com/client/v4/accounts/' + CF_ACCOUNT_ID + '/email/sending/send',
         {

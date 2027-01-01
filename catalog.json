@@ -1,7 +1,7 @@
 {
   "note": "题材、画幅与挂墙效果参考图录；规格与工艺按订单确认。",
   "items": [
-    {"id":"DF-101","img":"cat-01.webp","topic":"abstract","space":"hotel","process":"hand","cm":"60×90","in":"24×36","zh":"蓝金肌理 · 客房端景","en":"Blue & Gold Texture · Guestroom Focal"},
+    {"id":"DF-101","img":"cat-01.webp","topic":"abstract","space":"hotel","process":"hand","cm":"60×90","in":"24×36","zh":"厚涂笔触 · 蓝白抽象","en":"Impasto Strokes · Blue & White Abstract"},
     {"id":"DF-102","img":"cat-02.webp","topic":"abstract","space":"residential","process":"hand","cm":"50×70","in":"20×28","zh":"深海与浅滩 · 竖幅","en":"Deep Sea & Shoal · Vertical"},
     {"id":"DF-103","img":"cat-03.webp","topic":"landscape","space":"residential","process":"hand","cm":"60×80","in":"24×32","zh":"暖调风景 · 起居挂画","en":"Warm Landscape · Living Room"},
     {"id":"DF-104","img":"cat-04.webp","topic":"abstract","space":"retail","process":"print_hand","cm":"40×50","in":"16×20","zh":"色带构成 · 批量备货","en":"Colour Band Composition · Stock"},

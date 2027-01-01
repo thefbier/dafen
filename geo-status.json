@@ -1,6 +1,6 @@
 {
   "site": "https://dafen.cn",
-  "version": "v9-2027-01-01",
+  "version": "v10-2027-01-01",
   "checked": "2027-01-01",
   "next_review": "2027-02-01",
   "pages": 14,
@@ -21,6 +21,6 @@
   "mobile_nav": "wrap",
   "feed_items": 4,
   "feed_updated": "2027-01-01",
-  "update_cadence": "daily source scan; publish verified items within 1-3 days",
+  "update_cadence": "as published",
   "funding": "Cloudflare Pages free + GitHub free"
 }

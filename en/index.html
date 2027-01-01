@@ -154,6 +154,13 @@ li{margin:7px 0}
 .news-item h3{font-size:18px;margin:0 0 8px;line-height:1.5}
 .news-item p{font-size:14px;color:#453c33;margin:0 0 6px}
 .news-item .src{margin-top:14px;padding-top:10px}
+.heritage{display:grid;grid-template-columns:minmax(200px,.8fr) 2fr;gap:36px;align-items:start;background:var(--deep);color:#f2ece2;border:1px solid #36322e;border-radius:2px;padding:34px 36px;margin:0 0 28px}
+.heritage .yr{font-family:Georgia,var(--serif);font-size:clamp(46px,6vw,76px);line-height:1;color:var(--accent);letter-spacing:-.02em;font-weight:600}
+.heritage .yr small{display:block;font:12px/1.6 var(--sans);color:#b9b0a4;letter-spacing:.12em;margin-top:10px}
+.heritage h2{font-size:clamp(22px,2.2vw,30px);margin:0 0 12px;line-height:1.35;color:#f6f0e6}
+.heritage p{font-size:14px;color:#c8bfb2;line-height:1.85;margin:0 0 10px}
+.heritage .tl{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:16px;padding-top:14px;border-top:1px solid #3c3732;font-size:12.5px;color:#a9a094}
+@media(max-width:760px){.heritage{grid-template-columns:1fr;gap:18px;padding:24px 22px}}
 
 /* inquiry form */
 .form-box{background:rgba(255,253,249,.98);border:1px solid var(--line);border-radius:3px;padding:24px 26px;color:var(--ink)}
@@ -238,7 +245,13 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
 </header>
 <section class="hero" style="background-image:url('/assets/studio-hero.webp')" aria-label="Painter at work in a studio with a large canvas">
 <div class="wrap"><span class="kicker">Dafen Oil Painting · Since 2003 · Shenzhen, China</span><h1>Oil paintings, made to your specification</h1><p class="sub">Hand-painted reproductions, print-and-hand hybrids and original commissions — specified by size, brushwork grade, crating and destination before production starts.</p><ul class="pills"><li>Hand-painted</li><li>Print + hand</li><li>Originals</li><li>Export crating</li></ul>
-<div class="actions"><a class="btn-primary" href="/en/inquiry/">Start a brief</a><a class="btn-ghost" href="/en/sourcing/">Explore processes</a></div></div></section><main><div class="wrap"><section class="trust-strip"><div class="trust-grid"><div class="trust"><b>Process in writing</b><span>Hand-painted, print + hand or original — named on the order, never verbal.</span></div><div class="trust"><b>Six cost items, one total</b><span>Canvas, frame, crating, freight, insurance and duty responsibility stated upfront.</span></div><div class="trust"><b>Export-grade crating</b><span>Fumigation-free wooden crates, moisture barrier, corner guards and insured value.</span></div><div class="trust"><b>Rights &amp; provenance</b><span>Source-image rights, artist signature and registration records specified before production.</span></div></div></section>
+<div class="actions"><a class="btn-primary" href="/en/inquiry/">Start a brief</a><a class="btn-ghost" href="/en/sourcing/">Explore processes</a></div></div></section><main><div class="wrap"><section class="trust-strip"><div class="trust-grid"><div class="trust"><b>Process in writing</b><span>Hand-painted, print + hand or original — named on the order, never verbal.</span></div><div class="trust"><b>Six cost items, one total</b><span>Canvas, frame, crating, freight, insurance and duty responsibility stated upfront.</span></div><div class="trust"><b>Export-grade crating</b><span>Fumigation-free wooden crates, moisture barrier, corner guards and insured value.</span></div><div class="trust"><b>Rights &amp; provenance</b><span>Source-image rights, artist signature and registration records specified before production.</span></div></div></section><section class="heritage">
+<div class="yr">2003<small>SINCE 2003 · DAFEN.CN</small></div>
+<div><h2>Two decades at the source of Dafen oil painting</h2>
+<p>dafen.cn was registered on 27 September 2003 and Dafen Oil Painting went online the same year, well before the village's later trademark filings. Through the "Dafen Oil Painting" and "Dafen Oil Painting Trading" names and back, the domain and the site have stayed in continuous operation for more than twenty years.</p>
+<p>Behind it is a production base of 1,200+ studios and galleries, 20,000+ painters and artisans, and RMB 3.5 billion in annual output — supplying hotel groups, hospitality projects, retail chains and private collectors at home and abroad, quoted in both centimetres and inches.</p>
+<div class="tl"><span>2003 · domain registered &amp; site launched</span><span>20+ years · continuous online presence</span><span>1,200+ studios &amp; galleries</span><span>CM / IN dual-spec quoting</span></div>
+</div></section>
 <section class="section"><div class="sec-head"><span class="num">01</span><h2>Start with the space</h2></div>
 <p class="sec-lead">Project type sets the specification: repeatability for hospitality, size bands for retail, provenance for originals.</p>
 <div class="scenes"><a class="scene" href="/inquiry/"><img src="/assets/scene-hotel.webp" alt="Hotel &amp; Hospitality" loading="lazy"><div class="sc-body"><span class="sc-tag">BY SPACE</span><h3>Hotel &amp; Hospitality</h3><p>Repeatable room sets: brushwork grade, batch colour consistency, stretching and export crating.</p><span class="sc-link">Specify room sets →</span></div></a><a class="scene" href="/inquiry/"><img src="/assets/scene-home.webp" alt="Residential &amp; Retail" loading="lazy"><div class="sc-body"><span class="sc-tag">BY SPACE</span><h3>Residential &amp; Retail</h3><p>Sized and framed for living spaces, showrooms and wholesale stock, by size band and process tier.</p><span class="sc-link">Specify residential →</span></div></a><a class="scene" href="/en/sourcing/"><img src="/assets/scene-classic.webp" alt="Originals &amp; Framing" loading="lazy"><div class="sc-body"><span class="sc-tag">BY SPACE</span><h3>Originals &amp; Framing</h3><p>Original compositions and photo commissions with signature, provenance and agreed framing specs.</p><span class="sc-link">Compare processes →</span></div></a></div>
@@ -252,12 +265,12 @@ footer .credits{font-size:11px;color:#776f65;margin-top:16px;padding-top:12px;bo
 <div class="note">For size bands, typical lead times and the eight-point RFQ, see <a href="/en/sourcing/">Processes &amp; Sizes</a>. For export crating, tax refunds and rights records, see <a href="/en/export/">Shipping &amp; Export</a>.</div></section>
 <section class="section dark"><div class="sec-head"><span class="num">04</span><h2>Dafen in numbers</h2></div>
 <div class="metric"><b>RMB 3.5bn</b><span>Dafen oil painting annual output · Nanfang Daily, 2026-11-27</span></div><div class="metric"><b>1,200+</b><span>galleries and studios in the village · Longgang Gov, 2026-11</span></div><div class="metric"><b>20,000+</b><span>art workers · Longgang Gov, 2026-11</span></div><div class="metric"><b>10 stores</b><span>with foreign-card POS; 5,867 settled transactions · Nanfang Daily</span></div>
-<p class="src">Figures checked 2027-01-01. Statistics cover different reporting periods; refer to current official disclosures.</p>
+<p class="src">Statistics cover different reporting periods; refer to current official disclosures.</p>
 <a class="cta-dark" href="/en/inquiry/">Send your specification →</a></section>
 </div></main>
 <footer><div class="wrap">
 <p>Not affiliated with Dafen village authorities, museums or galleries. Terms, tax rules and prices follow current official notices and the signed order.</p>
-<p>Dafen Oil Painting · online since 2003 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
+<p>Dafen Oil Painting · since 2003 · Updated 2027-01-01 · dafen.cn · <a href="/en/news/">Industry notes</a> · <a href="/en/inquiry/">Send your brief</a></p>
 <p class="credits">Selected image sources: Kuadros, Pexels, Wikimedia Commons, Evendo, Paunkovic.</p>
 </div></footer>
 
